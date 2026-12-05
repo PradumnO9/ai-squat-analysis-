@@ -1,0 +1,45 @@
+{
+  "totalRepetitions": 2,
+  "fps": 10,
+  "baselineHipY": 1073.45,
+  "movementRangePixels": 278.85,
+  "movementThresholdHipY": 1143.16,
+  "repetitions": [
+    {
+      "repetition": 1,
+      "start": {
+        "frameIndex": 8,
+        "timestampSeconds": 0.8
+      },
+      "bottom": {
+        "frameIndex": 21,
+        "timestampSeconds": 2.1,
+        "hipY": 1369.53,
+        "confidence": 0.726,
+        "side": "left_hip"
+      },
+      "end": {
+        "frameIndex": 32,
+        "timestampSeconds": 3.2
+      }
+    },
+    {
+      "repetition": 2,
+      "start": {
+        "frameIndex": 49,
+        "timestampSeconds": 4.9
+      },
+      "bottom": {
+        "frameIndex": 62,
+        "timestampSeconds": 6.2,
+        "hipY": 1352.49,
+        "confidence": 0.752,
+        "side": "right_hip"
+      },
+      "end": {
+        "frameIndex": 74,
+        "timestampSeconds": 7.4
+      }
+    }
+  ]
+}

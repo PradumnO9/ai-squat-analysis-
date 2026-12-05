@@ -1,0 +1,74 @@
+{
+  "skillName": "Low-Bar Back Squat Assessment",
+  "version": "1.0.0",
+  "source": {
+    "document": "AI_Engineer_Hiring_Assignment.pdf",
+    "referencePages": "1-35"
+  },
+  "criteria": [
+    {
+      "id": "squat_depth",
+      "name": "Squat depth",
+      "standard": "The hips should drop below the level of the top of the patellas.",
+      "source": {
+        "section": "Squat Depth - Safety and Importance",
+        "page": 18,
+        "figure": "Figure 2-1"
+      },
+      "videoAssessment": {
+        "sideView": "Potentially assessable when the hip joint and top of the patella are clearly visible.",
+        "limitations": [
+          "MoveNet hip and knee keypoints are estimates.",
+          "The knee keypoint is not the top of the patella.",
+          "Occlusion or poor framing can prevent assessment."
+        ]
+      }
+    },
+    {
+      "id": "bar_path",
+      "name": "Bar path",
+      "standard": "The bar should remain vertically aligned with the middle of the foot.",
+      "source": {
+        "section": "Squat mechanics and balance",
+        "page": 14,
+        "figure": "Figure 2-5"
+      },
+      "videoAssessment": {
+        "sideView": "Potentially assessable when the barbell and foot are visible.",
+        "limitations": [
+          "The barbell must be tracked independently.",
+          "The midfoot must be localized reliably.",
+          "Occlusion can prevent assessment."
+        ]
+      }
+    },
+    {
+      "id": "torso_angle",
+      "name": "Torso angle",
+      "description": "Observe torso inclination in relation to the bar position and balance.",
+      "source": {
+        "section": "Squat mechanics and balance",
+        "page": 14
+      },
+      "videoAssessment": {
+        "possible": true,
+        "requiredLandmarks": [
+          "left_shoulder",
+          "right_shoulder",
+          "left_hip",
+          "right_hip"
+        ],
+        "limitations": [
+          "A two-dimensional torso angle is only an estimate.",
+          "Camera alignment affects the measurement.",
+          "The reference does not provide a universal acceptable angle threshold."
+        ]
+      }
+    }
+  ],
+  "resultStatuses": [
+    "meets_standard",
+    "does_not_meet_standard",
+    "cannot_assess"
+  ]
+}

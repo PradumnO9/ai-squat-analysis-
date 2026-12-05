@@ -1,0 +1,126 @@
+{
+  "criterion": "bar_path",
+  "totalRepetitions": 6,
+  "results": [
+    {
+      "repetition": 1,
+      "timestampSeconds": 3.8,
+      "criterion": "bar_path",
+      "status": "cannot_assess",
+      "barbellObservation": {
+        "x": 28,
+        "y": 997
+      },
+      "explanation": "The barbell position was tracked, but reliable foot landmarks were unavailable. Bar alignment with the middle of the foot cannot be assessed.",
+      "source": {
+        "section": "Squat mechanics and balance",
+        "page": 14
+      },
+      "limitations": [
+        "Heel and foot-index landmarks were unavailable.",
+        "Ankle confidence was below the configured confidence threshold.",
+        "Bar-to-midfoot alignment cannot be established reliably."
+      ]
+    },
+    {
+      "repetition": 2,
+      "timestampSeconds": 9,
+      "criterion": "bar_path",
+      "status": "cannot_assess",
+      "barbellObservation": {
+        "x": 67,
+        "y": 991
+      },
+      "explanation": "The barbell position was tracked, but reliable foot landmarks were unavailable. Bar alignment with the middle of the foot cannot be assessed.",
+      "source": {
+        "section": "Squat mechanics and balance",
+        "page": 14
+      },
+      "limitations": [
+        "Heel and foot-index landmarks were unavailable.",
+        "Ankle confidence was below the configured confidence threshold.",
+        "Bar-to-midfoot alignment cannot be established reliably."
+      ]
+    },
+    {
+      "repetition": 3,
+      "timestampSeconds": 13.8,
+      "criterion": "bar_path",
+      "status": "cannot_assess",
+      "barbellObservation": {
+        "x": 43,
+        "y": 391
+      },
+      "explanation": "The barbell position was tracked, but reliable foot landmarks were unavailable. Bar alignment with the middle of the foot cannot be assessed.",
+      "source": {
+        "section": "Squat mechanics and balance",
+        "page": 14
+      },
+      "limitations": [
+        "Heel and foot-index landmarks were unavailable.",
+        "Ankle confidence was below the configured confidence threshold.",
+        "Bar-to-midfoot alignment cannot be established reliably."
+      ]
+    },
+    {
+      "repetition": 4,
+      "timestampSeconds": 19.7,
+      "criterion": "bar_path",
+      "status": "cannot_assess",
+      "barbellObservation": {
+        "x": 100,
+        "y": 928
+      },
+      "explanation": "The barbell position was tracked, but reliable foot landmarks were unavailable. Bar alignment with the middle of the foot cannot be assessed.",
+      "source": {
+        "section": "Squat mechanics and balance",
+        "page": 14
+      },
+      "limitations": [
+        "Heel and foot-index landmarks were unavailable.",
+        "Ankle confidence was below the configured confidence threshold.",
+        "Bar-to-midfoot alignment cannot be established reliably."
+      ]
+    },
+    {
+      "repetition": 5,
+      "timestampSeconds": 26.5,
+      "criterion": "bar_path",
+      "status": "cannot_assess",
+      "barbellObservation": {
+        "x": 121,
+        "y": 991
+      },
+      "explanation": "The barbell position was tracked, but reliable foot landmarks were unavailable. Bar alignment with the middle of the foot cannot be assessed.",
+      "source": {
+        "section": "Squat mechanics and balance",
+        "page": 14
+      },
+      "limitations": [
+        "Heel and foot-index landmarks were unavailable.",
+        "Ankle confidence was below the configured confidence threshold.",
+        "Bar-to-midfoot alignment cannot be established reliably."
+      ]
+    },
+    {
+      "repetition": 6,
+      "timestampSeconds": 34.5,
+      "criterion": "bar_path",
+      "status": "cannot_assess",
+      "barbellObservation": {
+        "x": 154,
+        "y": 1006
+      },
+      "explanation": "The barbell position was tracked, but reliable foot landmarks were unavailable. Bar alignment with the middle of the foot cannot be assessed.",
+      "source": {
+        "section": "Squat mechanics and balance",
+        "page": 14
+      },
+      "limitations": [
+        "Heel and foot-index landmarks were unavailable.",
+        "Ankle confidence was below the configured confidence threshold.",
+        "Bar-to-midfoot alignment cannot be established reliably."
+      ]
+    }
+  ]
+}

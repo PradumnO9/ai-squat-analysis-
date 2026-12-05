@@ -1,0 +1,1277 @@
+{
+  "totalFrames": 79,
+  "trackedFrames": 79,
+  "lowSimilarityFrames": 0,
+  "referenceRegion": {
+    "x": 548,
+    "y": 607,
+    "width": 50,
+    "height": 50
+  },
+  "results": [
+    {
+      "frameIndex": 0,
+      "timestampSeconds": 0,
+      "barbellCenter": {
+        "x": 573,
+        "y": 632
+      },
+      "region": {
+        "x": 548,
+        "y": 607,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9743,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 1,
+      "timestampSeconds": 0.1,
+      "barbellCenter": {
+        "x": 573,
+        "y": 635
+      },
+      "region": {
+        "x": 548,
+        "y": 610,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.974,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 2,
+      "timestampSeconds": 0.2,
+      "barbellCenter": {
+        "x": 570,
+        "y": 635
+      },
+      "region": {
+        "x": 545,
+        "y": 610,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.987,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 3,
+      "timestampSeconds": 0.3,
+      "barbellCenter": {
+        "x": 564,
+        "y": 638
+      },
+      "region": {
+        "x": 539,
+        "y": 613,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9798,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 4,
+      "timestampSeconds": 0.4,
+      "barbellCenter": {
+        "x": 555,
+        "y": 647
+      },
+      "region": {
+        "x": 530,
+        "y": 622,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9834,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 5,
+      "timestampSeconds": 0.5,
+      "barbellCenter": {
+        "x": 549,
+        "y": 665
+      },
+      "region": {
+        "x": 524,
+        "y": 640,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9742,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 6,
+      "timestampSeconds": 0.6,
+      "barbellCenter": {
+        "x": 543,
+        "y": 689
+      },
+      "region": {
+        "x": 518,
+        "y": 664,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.974,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 7,
+      "timestampSeconds": 0.7,
+      "barbellCenter": {
+        "x": 540,
+        "y": 725
+      },
+      "region": {
+        "x": 515,
+        "y": 700,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9624,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 8,
+      "timestampSeconds": 0.8,
+      "barbellCenter": {
+        "x": 537,
+        "y": 764
+      },
+      "region": {
+        "x": 512,
+        "y": 739,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9589,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 9,
+      "timestampSeconds": 0.9,
+      "barbellCenter": {
+        "x": 534,
+        "y": 809
+      },
+      "region": {
+        "x": 509,
+        "y": 784,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.964,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 10,
+      "timestampSeconds": 1,
+      "barbellCenter": {
+        "x": 531,
+        "y": 854
+      },
+      "region": {
+        "x": 506,
+        "y": 829,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9476,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 11,
+      "timestampSeconds": 1.1,
+      "barbellCenter": {
+        "x": 528,
+        "y": 896
+      },
+      "region": {
+        "x": 503,
+        "y": 871,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9395,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 12,
+      "timestampSeconds": 1.2,
+      "barbellCenter": {
+        "x": 522,
+        "y": 935
+      },
+      "region": {
+        "x": 497,
+        "y": 910,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9399,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 13,
+      "timestampSeconds": 1.3,
+      "barbellCenter": {
+        "x": 516,
+        "y": 971
+      },
+      "region": {
+        "x": 491,
+        "y": 946,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9279,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 14,
+      "timestampSeconds": 1.4,
+      "barbellCenter": {
+        "x": 519,
+        "y": 995
+      },
+      "region": {
+        "x": 494,
+        "y": 970,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9203,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 15,
+      "timestampSeconds": 1.5,
+      "barbellCenter": {
+        "x": 516,
+        "y": 1022
+      },
+      "region": {
+        "x": 491,
+        "y": 997,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9166,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 16,
+      "timestampSeconds": 1.6,
+      "barbellCenter": {
+        "x": 516,
+        "y": 1043
+      },
+      "region": {
+        "x": 491,
+        "y": 1018,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.917,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 17,
+      "timestampSeconds": 1.7,
+      "barbellCenter": {
+        "x": 513,
+        "y": 1064
+      },
+      "region": {
+        "x": 488,
+        "y": 1039,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9178,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 18,
+      "timestampSeconds": 1.8,
+      "barbellCenter": {
+        "x": 513,
+        "y": 1085
+      },
+      "region": {
+        "x": 488,
+        "y": 1060,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9181,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 19,
+      "timestampSeconds": 1.9,
+      "barbellCenter": {
+        "x": 516,
+        "y": 1112
+      },
+      "region": {
+        "x": 491,
+        "y": 1087,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9137,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 20,
+      "timestampSeconds": 2,
+      "barbellCenter": {
+        "x": 513,
+        "y": 1133
+      },
+      "region": {
+        "x": 488,
+        "y": 1108,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9038,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 21,
+      "timestampSeconds": 2.1,
+      "barbellCenter": {
+        "x": 480,
+        "y": 1118
+      },
+      "region": {
+        "x": 455,
+        "y": 1093,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.8984,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 22,
+      "timestampSeconds": 2.2,
+      "barbellCenter": {
+        "x": 465,
+        "y": 1070
+      },
+      "region": {
+        "x": 440,
+        "y": 1045,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.8983,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 23,
+      "timestampSeconds": 2.3,
+      "barbellCenter": {
+        "x": 375,
+        "y": 1034
+      },
+      "region": {
+        "x": 350,
+        "y": 1009,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9034,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 24,
+      "timestampSeconds": 2.4,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9199,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 25,
+      "timestampSeconds": 2.5,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9212,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 26,
+      "timestampSeconds": 2.6,
+      "barbellCenter": {
+        "x": 363,
+        "y": 1037
+      },
+      "region": {
+        "x": 338,
+        "y": 1012,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9212,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 27,
+      "timestampSeconds": 2.7,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9211,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 28,
+      "timestampSeconds": 2.8,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9211,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 29,
+      "timestampSeconds": 2.9,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9212,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 30,
+      "timestampSeconds": 3,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9212,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 31,
+      "timestampSeconds": 3.1,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9212,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 32,
+      "timestampSeconds": 3.2,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9197,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 33,
+      "timestampSeconds": 3.3,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9197,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 34,
+      "timestampSeconds": 3.4,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9197,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 35,
+      "timestampSeconds": 3.5,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9197,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 36,
+      "timestampSeconds": 3.6,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9197,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 37,
+      "timestampSeconds": 3.7,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9197,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 38,
+      "timestampSeconds": 3.8,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9199,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 39,
+      "timestampSeconds": 3.9,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9196,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 40,
+      "timestampSeconds": 4,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9198,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 41,
+      "timestampSeconds": 4.1,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9198,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 42,
+      "timestampSeconds": 4.2,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9199,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 43,
+      "timestampSeconds": 4.3,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9199,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 44,
+      "timestampSeconds": 4.4,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9198,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 45,
+      "timestampSeconds": 4.5,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9198,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 46,
+      "timestampSeconds": 4.6,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9197,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 47,
+      "timestampSeconds": 4.7,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9197,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 48,
+      "timestampSeconds": 4.8,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9198,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 49,
+      "timestampSeconds": 4.9,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9197,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 50,
+      "timestampSeconds": 5,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9198,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 51,
+      "timestampSeconds": 5.1,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9208,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 52,
+      "timestampSeconds": 5.2,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9209,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 53,
+      "timestampSeconds": 5.3,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1037
+      },
+      "region": {
+        "x": 281,
+        "y": 1012,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9251,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 54,
+      "timestampSeconds": 5.4,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9221,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 55,
+      "timestampSeconds": 5.5,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9222,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 56,
+      "timestampSeconds": 5.6,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9222,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 57,
+      "timestampSeconds": 5.7,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9226,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 58,
+      "timestampSeconds": 5.8,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1037
+      },
+      "region": {
+        "x": 281,
+        "y": 1012,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9219,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 59,
+      "timestampSeconds": 5.9,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9221,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 60,
+      "timestampSeconds": 6,
+      "barbellCenter": {
+        "x": 303,
+        "y": 1040
+      },
+      "region": {
+        "x": 278,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9221,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 61,
+      "timestampSeconds": 6.1,
+      "barbellCenter": {
+        "x": 303,
+        "y": 1037
+      },
+      "region": {
+        "x": 278,
+        "y": 1012,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9217,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 62,
+      "timestampSeconds": 6.2,
+      "barbellCenter": {
+        "x": 300,
+        "y": 1040
+      },
+      "region": {
+        "x": 275,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9218,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 63,
+      "timestampSeconds": 6.3,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9215,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 64,
+      "timestampSeconds": 6.4,
+      "barbellCenter": {
+        "x": 303,
+        "y": 1040
+      },
+      "region": {
+        "x": 278,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9216,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 65,
+      "timestampSeconds": 6.5,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1037
+      },
+      "region": {
+        "x": 281,
+        "y": 1012,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9215,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 66,
+      "timestampSeconds": 6.6,
+      "barbellCenter": {
+        "x": 300,
+        "y": 1040
+      },
+      "region": {
+        "x": 275,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9218,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 67,
+      "timestampSeconds": 6.7,
+      "barbellCenter": {
+        "x": 303,
+        "y": 1037
+      },
+      "region": {
+        "x": 278,
+        "y": 1012,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9216,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 68,
+      "timestampSeconds": 6.8,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1037
+      },
+      "region": {
+        "x": 281,
+        "y": 1012,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9222,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 69,
+      "timestampSeconds": 6.9,
+      "barbellCenter": {
+        "x": 303,
+        "y": 1040
+      },
+      "region": {
+        "x": 278,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9221,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 70,
+      "timestampSeconds": 7,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9229,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 71,
+      "timestampSeconds": 7.1,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9229,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 72,
+      "timestampSeconds": 7.2,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1040
+      },
+      "region": {
+        "x": 281,
+        "y": 1015,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.923,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 73,
+      "timestampSeconds": 7.3,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1037
+      },
+      "region": {
+        "x": 281,
+        "y": 1012,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9226,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 74,
+      "timestampSeconds": 7.4,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1037
+      },
+      "region": {
+        "x": 281,
+        "y": 1012,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9231,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 75,
+      "timestampSeconds": 7.5,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1037
+      },
+      "region": {
+        "x": 281,
+        "y": 1012,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9225,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 76,
+      "timestampSeconds": 7.6,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1037
+      },
+      "region": {
+        "x": 281,
+        "y": 1012,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9225,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 77,
+      "timestampSeconds": 7.7,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1037
+      },
+      "region": {
+        "x": 281,
+        "y": 1012,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9223,
+      "status": "tracked"
+    },
+    {
+      "frameIndex": 78,
+      "timestampSeconds": 7.8,
+      "barbellCenter": {
+        "x": 306,
+        "y": 1037
+      },
+      "region": {
+        "x": 281,
+        "y": 1012,
+        "width": 50,
+        "height": 50
+      },
+      "similarity": 0.9225,
+      "status": "tracked"
+    }
+  ]
+}

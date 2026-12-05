@@ -1,0 +1,23 @@
+{
+  "totalTransitions": 78,
+  "medianMovementPixels": 26.83,
+  "medianAbsoluteDeviation": 17.35,
+  "outlierLimitPixels": 78.87,
+  "suspiciousMovements": [
+    {
+      "frameIndex": 64,
+      "timestampSeconds": 6.4,
+      "dx": -90,
+      "dy": -87,
+      "distance": 125.1758762701504
+    },
+    {
+      "frameIndex": 65,
+      "timestampSeconds": 6.5,
+      "dx": -87,
+      "dy": 6,
+      "distance": 87.20665112249179
+    }
+  ],
+  "note": "Statistical outliers require review. They are not proof of tracking failure."
+}

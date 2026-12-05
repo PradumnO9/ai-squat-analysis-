@@ -1,0 +1,175 @@
+{
+  "criterionId": "torso_angle",
+  "criterion": "Torso angle",
+  "totalRepetitions": 6,
+  "assessments": [
+    {
+      "repetition": 1,
+      "criterion": "Torso angle",
+      "status": "cannot_assess",
+      "timestampSeconds": 3.8,
+      "observed": {
+        "side": "right",
+        "torsoAngleFromVerticalDegrees": 19.44,
+        "shoulder": {
+          "x": 547.4,
+          "y": 1044.18,
+          "confidence": 0.668
+        },
+        "hip": {
+          "x": 483.19,
+          "y": 1226.13,
+          "confidence": 0.6
+        }
+      },
+      "explanation": "The estimated torso angle relative to vertical is 19.44 degrees. This is a two-dimensional image measurement, not a complete assessment of spinal position or squat technique. The reference does not establish a universal acceptable angle threshold.",
+      "feedback": "Review the torso position alongside the bar position and balance. This measurement alone does not establish whether the technique meets the reference standard.",
+      "uncertainty": "Moderate to high: the angle depends on camera alignment and estimated shoulder and hip landmarks.",
+      "source": {
+        "document": "AI_Engineer_Hiring_Assignment.pdf",
+        "section": "Squat mechanics and balance",
+        "page": 14
+      }
+    },
+    {
+      "repetition": 2,
+      "criterion": "Torso angle",
+      "status": "cannot_assess",
+      "timestampSeconds": 9,
+      "observed": {
+        "side": "left",
+        "torsoAngleFromVerticalDegrees": 51.12,
+        "shoulder": {
+          "x": 616.59,
+          "y": 1025.32,
+          "confidence": 0.363
+        },
+        "hip": {
+          "x": 334.84,
+          "y": 1252.51,
+          "confidence": 0.313
+        }
+      },
+      "explanation": "The estimated torso angle relative to vertical is 51.12 degrees. This is a two-dimensional image measurement, not a complete assessment of spinal position or squat technique. The reference does not establish a universal acceptable angle threshold.",
+      "feedback": "Review the torso position alongside the bar position and balance. This measurement alone does not establish whether the technique meets the reference standard.",
+      "uncertainty": "Moderate to high: the angle depends on camera alignment and estimated shoulder and hip landmarks.",
+      "source": {
+        "document": "AI_Engineer_Hiring_Assignment.pdf",
+        "section": "Squat mechanics and balance",
+        "page": 14
+      }
+    },
+    {
+      "repetition": 3,
+      "criterion": "Torso angle",
+      "status": "cannot_assess",
+      "timestampSeconds": 13.8,
+      "observed": {
+        "side": "right",
+        "torsoAngleFromVerticalDegrees": 9.12,
+        "shoulder": {
+          "x": 560.32,
+          "y": 988.08,
+          "confidence": 0.718
+        },
+        "hip": {
+          "x": 531.2,
+          "y": 1169.52,
+          "confidence": 0.552
+        }
+      },
+      "explanation": "The estimated torso angle relative to vertical is 9.12 degrees. This is a two-dimensional image measurement, not a complete assessment of spinal position or squat technique. The reference does not establish a universal acceptable angle threshold.",
+      "feedback": "Review the torso position alongside the bar position and balance. This measurement alone does not establish whether the technique meets the reference standard.",
+      "uncertainty": "Moderate to high: the angle depends on camera alignment and estimated shoulder and hip landmarks.",
+      "source": {
+        "document": "AI_Engineer_Hiring_Assignment.pdf",
+        "section": "Squat mechanics and balance",
+        "page": 14
+      }
+    },
+    {
+      "repetition": 4,
+      "criterion": "Torso angle",
+      "status": "cannot_assess",
+      "timestampSeconds": 19.7,
+      "observed": {
+        "side": "right",
+        "torsoAngleFromVerticalDegrees": 19.44,
+        "shoulder": {
+          "x": 564.72,
+          "y": 1037.81,
+          "confidence": 0.702
+        },
+        "hip": {
+          "x": 495.62,
+          "y": 1233.64,
+          "confidence": 0.545
+        }
+      },
+      "explanation": "The estimated torso angle relative to vertical is 19.44 degrees. This is a two-dimensional image measurement, not a complete assessment of spinal position or squat technique. The reference does not establish a universal acceptable angle threshold.",
+      "feedback": "Review the torso position alongside the bar position and balance. This measurement alone does not establish whether the technique meets the reference standard.",
+      "uncertainty": "Moderate to high: the angle depends on camera alignment and estimated shoulder and hip landmarks.",
+      "source": {
+        "document": "AI_Engineer_Hiring_Assignment.pdf",
+        "section": "Squat mechanics and balance",
+        "page": 14
+      }
+    },
+    {
+      "repetition": 5,
+      "criterion": "Torso angle",
+      "status": "cannot_assess",
+      "timestampSeconds": 26.5,
+      "observed": {
+        "side": "right",
+        "torsoAngleFromVerticalDegrees": 3.38,
+        "shoulder": {
+          "x": 567.15,
+          "y": 1051.18,
+          "confidence": 0.787
+        },
+        "hip": {
+          "x": 555.11,
+          "y": 1255.28,
+          "confidence": 0.594
+        }
+      },
+      "explanation": "The estimated torso angle relative to vertical is 3.38 degrees. This is a two-dimensional image measurement, not a complete assessment of spinal position or squat technique. The reference does not establish a universal acceptable angle threshold.",
+      "feedback": "Review the torso position alongside the bar position and balance. This measurement alone does not establish whether the technique meets the reference standard.",
+      "uncertainty": "Moderate to high: the angle depends on camera alignment and estimated shoulder and hip landmarks.",
+      "source": {
+        "document": "AI_Engineer_Hiring_Assignment.pdf",
+        "section": "Squat mechanics and balance",
+        "page": 14
+      }
+    },
+    {
+      "repetition": 6,
+      "criterion": "Torso angle",
+      "status": "cannot_assess",
+      "timestampSeconds": 34.5,
+      "observed": {
+        "side": "right",
+        "torsoAngleFromVerticalDegrees": 6.14,
+        "shoulder": {
+          "x": 608.05,
+          "y": 1046.74,
+          "confidence": 0.765
+        },
+        "hip": {
+          "x": 588.08,
+          "y": 1232.23,
+          "confidence": 0.6
+        }
+      },
+      "explanation": "The estimated torso angle relative to vertical is 6.14 degrees. This is a two-dimensional image measurement, not a complete assessment of spinal position or squat technique. The reference does not establish a universal acceptable angle threshold.",
+      "feedback": "Review the torso position alongside the bar position and balance. This measurement alone does not establish whether the technique meets the reference standard.",
+      "uncertainty": "Moderate to high: the angle depends on camera alignment and estimated shoulder and hip landmarks.",
+      "source": {
+        "document": "AI_Engineer_Hiring_Assignment.pdf",
+        "section": "Squat mechanics and balance",
+        "page": 14
+      }
+    }
+  ]
+}

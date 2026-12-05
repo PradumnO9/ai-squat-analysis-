@@ -1,0 +1,117 @@
+{
+  "totalRepetitions": 6,
+  "fps": 10,
+  "baselineHipY": 912.83,
+  "movementRangePixels": 299.73,
+  "movementThresholdHipY": 987.77,
+  "repetitions": [
+    {
+      "repetition": 1,
+      "start": {
+        "frameIndex": 0,
+        "timestampSeconds": 0
+      },
+      "bottom": {
+        "frameIndex": 38,
+        "timestampSeconds": 3.8,
+        "hipY": 1226.13,
+        "confidence": 0.6,
+        "side": "right_hip"
+      },
+      "end": {
+        "frameIndex": 53,
+        "timestampSeconds": 5.3
+      }
+    },
+    {
+      "repetition": 2,
+      "start": {
+        "frameIndex": 76,
+        "timestampSeconds": 7.6
+      },
+      "bottom": {
+        "frameIndex": 90,
+        "timestampSeconds": 9,
+        "hipY": 1252.51,
+        "confidence": 0.313,
+        "side": "left_hip"
+      },
+      "end": {
+        "frameIndex": 100,
+        "timestampSeconds": 10
+      }
+    },
+    {
+      "repetition": 3,
+      "start": {
+        "frameIndex": 127,
+        "timestampSeconds": 12.7
+      },
+      "bottom": {
+        "frameIndex": 138,
+        "timestampSeconds": 13.8,
+        "hipY": 1169.52,
+        "confidence": 0.552,
+        "side": "right_hip"
+      },
+      "end": {
+        "frameIndex": 149,
+        "timestampSeconds": 14.9
+      }
+    },
+    {
+      "repetition": 4,
+      "start": {
+        "frameIndex": 184,
+        "timestampSeconds": 18.4
+      },
+      "bottom": {
+        "frameIndex": 197,
+        "timestampSeconds": 19.7,
+        "hipY": 1233.64,
+        "confidence": 0.545,
+        "side": "right_hip"
+      },
+      "end": {
+        "frameIndex": 212,
+        "timestampSeconds": 21.2
+      }
+    },
+    {
+      "repetition": 5,
+      "start": {
+        "frameIndex": 253,
+        "timestampSeconds": 25.3
+      },
+      "bottom": {
+        "frameIndex": 265,
+        "timestampSeconds": 26.5,
+        "hipY": 1255.28,
+        "confidence": 0.594,
+        "side": "right_hip"
+      },
+      "end": {
+        "frameIndex": 279,
+        "timestampSeconds": 27.9
+      }
+    },
+    {
+      "repetition": 6,
+      "start": {
+        "frameIndex": 331,
+        "timestampSeconds": 33.1
+      },
+      "bottom": {
+        "frameIndex": 345,
+        "timestampSeconds": 34.5,
+        "hipY": 1232.23,
+        "confidence": 0.6,
+        "side": "right_hip"
+      },
+      "end": {
+        "frameIndex": 364,
+        "timestampSeconds": 36.4
+      }
+    }
+  ]
+}

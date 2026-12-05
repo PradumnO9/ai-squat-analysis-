@@ -1,0 +1,246 @@
+{
+  "reportVersion": "1.0.0",
+  "generatedAt": "2026-12-05T11:22:10.576Z",
+  "video": {
+    "totalFrames": 79,
+    "analyzedFrames": 79,
+    "failedFrames": 0,
+    "framesPerSecond": 10,
+    "durationSeconds": 7.9
+  },
+  "summary": {
+    "repetitionsDetected": 2,
+    "overallStatus": "partial_assessment",
+    "note": "Some squat criteria cannot be assessed reliably from the available side-view landmarks. No unsupported pass/fail conclusions are made."
+  },
+  "trackingQuality": {
+    "barbellTransitions": 78,
+    "medianMovementPixels": 27.66,
+    "suspiciousMovementCount": 2,
+    "suspiciousMovements": [
+      {
+        "frameIndex": 63,
+        "timestampSeconds": 6.3,
+        "dx": -87,
+        "dy": -90,
+        "distance": 125.1758762701504
+      },
+      {
+        "frameIndex": 64,
+        "timestampSeconds": 6.4,
+        "dx": -84,
+        "dy": 9,
+        "distance": 84.48076704197234
+      }
+    ],
+    "note": "Statistical outliers require review. They are not proof of tracking failure."
+  },
+  "barbellTracking": {
+    "totalFrames": 79,
+    "trackedFrames": 79,
+    "lowSimilarityFrames": 0
+  },
+  "repetitions": [
+    {
+      "repetition": 1,
+      "timing": {
+        "startSeconds": 0.8,
+        "bottomSeconds": 2.1,
+        "endSeconds": 3.2
+      },
+      "findings": [
+        {
+          "criterionId": "squat_depth",
+          "criterion": "Squat depth",
+          "status": "cannot_assess",
+          "measurementStatus": "estimated",
+          "measurementLabel": "Joint-position estimate available",
+          "observed": {
+            "side": "left",
+            "estimatedHipJoint": {
+              "x": 709.87,
+              "y": 1369.53,
+              "confidence": 0.726
+            },
+            "estimatedKneeJoint": {
+              "x": 456.95,
+              "y": 1389.83,
+              "confidence": 0.739
+            },
+            "hipToKneeJointVerticalDifferencePixels": -20.3,
+            "interpretation": "Estimated hip joint is above the estimated knee joint."
+          },
+          "explanation": "The reference compares the hip with the top of the patella. The available pose model provides an estimated knee-joint center, not the top of the patella. Therefore the required anatomical comparison cannot be established from these landmarks alone.",
+          "feedback": "Record a clear side-view video with the hip and kneecap visible. No depth pass or fail conclusion is made for this repetition.",
+          "source": {
+            "document": "AI_Engineer_Hiring_Assignment.pdf",
+            "section": "Squat Depth - Safety and Importance",
+            "page": 18,
+            "figure": "Figure 2-1"
+          },
+          "uncertainty": "High: patella top is not directly detected."
+        },
+        {
+          "criterionId": "torso_angle",
+          "criterion": "Torso angle",
+          "status": "cannot_assess",
+          "measurementStatus": "measured",
+          "measurementLabel": "Torso angle measured",
+          "timestampSeconds": 2.1,
+          "observed": {
+            "side": "right",
+            "torsoAngleFromVerticalDegrees": 26.19,
+            "shoulder": {
+              "x": 579.72,
+              "y": 1133.08,
+              "confidence": 0.59
+            },
+            "hip": {
+              "x": 685.34,
+              "y": 1347.82,
+              "confidence": 0.707
+            }
+          },
+          "explanation": "The estimated torso angle relative to vertical is 26.19 degrees. This measurement is available, but it does not independently establish correct or incorrect squat technique. The reference does not specify a universal acceptable torso-angle threshold.",
+          "feedback": "Review the torso position alongside the bar position and balance. This measurement alone does not establish whether the technique meets the reference standard.",
+          "source": {
+            "document": "AI_Engineer_Hiring_Assignment.pdf",
+            "section": "Squat mechanics and balance",
+            "page": 14
+          },
+          "uncertainty": "Moderate to high: the angle depends on camera alignment and estimated shoulder and hip landmarks."
+        },
+        {
+          "criterionId": "bar_path",
+          "criterion": "Bar path",
+          "status": "cannot_assess",
+          "measurementStatus": "tracked",
+          "measurementLabel": "Barbell position tracked",
+          "timestampSeconds": 2.1,
+          "observed": {
+            "barbellPosition": {
+              "x": 463,
+              "y": 1114
+            }
+          },
+          "explanation": "The barbell position was successfully tracked at the bottom position. However, reliable midfoot landmarks are unavailable, so bar-over-midfoot alignment cannot be assessed.",
+          "feedback": "Record a clear side-view video with the feet and barbell fully visible so their alignment can be evaluated.",
+          "source": {
+            "document": "AI_Engineer_Hiring_Assignment.pdf",
+            "section": "Squat mechanics and balance",
+            "page": 14
+          },
+          "uncertainty": "Heel and foot-index landmarks are not reliably available. Bar-over-midfoot alignment cannot be established."
+        }
+      ],
+      "trackingWarnings": []
+    },
+    {
+      "repetition": 2,
+      "timing": {
+        "startSeconds": 4.9,
+        "bottomSeconds": 6.2,
+        "endSeconds": 7.4
+      },
+      "findings": [
+        {
+          "criterionId": "squat_depth",
+          "criterion": "Squat depth",
+          "status": "cannot_assess",
+          "measurementStatus": "estimated",
+          "measurementLabel": "Joint-position estimate available",
+          "observed": {
+            "side": "left",
+            "estimatedHipJoint": {
+              "x": 709.1,
+              "y": 1371.77,
+              "confidence": 0.744
+            },
+            "estimatedKneeJoint": {
+              "x": 455.26,
+              "y": 1391.56,
+              "confidence": 0.854
+            },
+            "hipToKneeJointVerticalDifferencePixels": -19.79,
+            "interpretation": "Estimated hip joint is above the estimated knee joint."
+          },
+          "explanation": "The reference compares the hip with the top of the patella. The available pose model provides an estimated knee-joint center, not the top of the patella. Therefore the required anatomical comparison cannot be established from these landmarks alone.",
+          "feedback": "Record a clear side-view video with the hip and kneecap visible. No depth pass or fail conclusion is made for this repetition.",
+          "source": {
+            "document": "AI_Engineer_Hiring_Assignment.pdf",
+            "section": "Squat Depth - Safety and Importance",
+            "page": 18,
+            "figure": "Figure 2-1"
+          },
+          "uncertainty": "High: patella top is not directly detected."
+        },
+        {
+          "criterionId": "torso_angle",
+          "criterion": "Torso angle",
+          "status": "cannot_assess",
+          "measurementStatus": "measured",
+          "measurementLabel": "Torso angle measured",
+          "timestampSeconds": 6.2,
+          "observed": {
+            "side": "left",
+            "torsoAngleFromVerticalDegrees": 33.94,
+            "shoulder": {
+              "x": 552.89,
+              "y": 1139.63,
+              "confidence": 0.63
+            },
+            "hip": {
+              "x": 709.1,
+              "y": 1371.77,
+              "confidence": 0.744
+            }
+          },
+          "explanation": "The estimated torso angle relative to vertical is 33.94 degrees. This measurement is available, but it does not independently establish correct or incorrect squat technique. The reference does not specify a universal acceptable torso-angle threshold.",
+          "feedback": "Review the torso position alongside the bar position and balance. This measurement alone does not establish whether the technique meets the reference standard.",
+          "source": {
+            "document": "AI_Engineer_Hiring_Assignment.pdf",
+            "section": "Squat mechanics and balance",
+            "page": 14
+          },
+          "uncertainty": "Moderate to high: the angle depends on camera alignment and estimated shoulder and hip landmarks."
+        },
+        {
+          "criterionId": "bar_path",
+          "criterion": "Bar path",
+          "status": "cannot_assess",
+          "measurementStatus": "tracked",
+          "measurementLabel": "Barbell position tracked",
+          "timestampSeconds": 6.2,
+          "observed": {
+            "barbellPosition": {
+              "x": 475,
+              "y": 1123
+            }
+          },
+          "explanation": "The barbell position was successfully tracked at the bottom position. However, reliable midfoot landmarks are unavailable, so bar-over-midfoot alignment cannot be assessed.",
+          "feedback": "Record a clear side-view video with the feet and barbell fully visible so their alignment can be evaluated.",
+          "source": {
+            "document": "AI_Engineer_Hiring_Assignment.pdf",
+            "section": "Squat mechanics and balance",
+            "page": 14
+          },
+          "uncertainty": "Heel and foot-index landmarks are not reliably available. Bar-over-midfoot alignment cannot be established."
+        }
+      ],
+      "trackingWarnings": [
+        {
+          "timestampSeconds": 6.3,
+          "frameIndex": 63,
+          "movementPixels": 125.18,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 6.4,
+          "frameIndex": 64,
+          "movementPixels": 84.48,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        }
+      ]
+    }
+  ]
+}

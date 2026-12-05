@@ -1,0 +1,69 @@
+{
+  "criterionId": "squat_depth",
+  "criterion": "Squat depth",
+  "totalRepetitions": 2,
+  "assessments": [
+    {
+      "repetition": 1,
+      "criterion": "Squat depth",
+      "status": "cannot_assess",
+      "measurementStatus": "estimated",
+      "measurementLabel": "Joint-position estimate available",
+      "observed": {
+        "side": "left",
+        "estimatedHipJoint": {
+          "x": 709.87,
+          "y": 1369.53,
+          "confidence": 0.726
+        },
+        "estimatedKneeJoint": {
+          "x": 456.95,
+          "y": 1389.83,
+          "confidence": 0.739
+        },
+        "hipToKneeJointVerticalDifferencePixels": -20.3,
+        "interpretation": "Estimated hip joint is above the estimated knee joint."
+      },
+      "explanation": "The reference compares the hip with the top of the patella. The available pose model provides an estimated knee-joint center, not the top of the patella. Therefore the required anatomical comparison cannot be established from these landmarks alone.",
+      "feedback": "Record a clear side-view video with the hip and kneecap visible. No depth pass or fail conclusion is made for this repetition.",
+      "source": {
+        "document": "AI_Engineer_Hiring_Assignment.pdf",
+        "section": "Squat Depth - Safety and Importance",
+        "page": 18,
+        "figure": "Figure 2-1"
+      },
+      "uncertainty": "High: patella top is not directly detected."
+    },
+    {
+      "repetition": 2,
+      "criterion": "Squat depth",
+      "status": "cannot_assess",
+      "measurementStatus": "estimated",
+      "measurementLabel": "Joint-position estimate available",
+      "observed": {
+        "side": "left",
+        "estimatedHipJoint": {
+          "x": 709.1,
+          "y": 1371.77,
+          "confidence": 0.744
+        },
+        "estimatedKneeJoint": {
+          "x": 455.26,
+          "y": 1391.56,
+          "confidence": 0.854
+        },
+        "hipToKneeJointVerticalDifferencePixels": -19.79,
+        "interpretation": "Estimated hip joint is above the estimated knee joint."
+      },
+      "explanation": "The reference compares the hip with the top of the patella. The available pose model provides an estimated knee-joint center, not the top of the patella. Therefore the required anatomical comparison cannot be established from these landmarks alone.",
+      "feedback": "Record a clear side-view video with the hip and kneecap visible. No depth pass or fail conclusion is made for this repetition.",
+      "source": {
+        "document": "AI_Engineer_Hiring_Assignment.pdf",
+        "section": "Squat Depth - Safety and Importance",
+        "page": 18,
+        "figure": "Figure 2-1"
+      },
+      "uncertainty": "High: patella top is not directly detected."
+    }
+  ]
+}

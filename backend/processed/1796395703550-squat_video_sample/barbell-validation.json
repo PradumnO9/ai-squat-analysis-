@@ -1,0 +1,716 @@
+{
+  "totalTransitions": 366,
+  "medianMovementPixels": 12,
+  "medianAbsoluteDeviation": 12,
+  "outlierLimitPixels": 48,
+  "suspiciousMovements": [
+    {
+      "frameIndex": 22,
+      "timestampSeconds": 2.2,
+      "dx": -54,
+      "dy": 81,
+      "distance": 97.3498844375277
+    },
+    {
+      "frameIndex": 23,
+      "timestampSeconds": 2.3,
+      "dx": 48,
+      "dy": 15,
+      "distance": 50.28916384272063
+    },
+    {
+      "frameIndex": 24,
+      "timestampSeconds": 2.4,
+      "dx": -3,
+      "dy": 57,
+      "distance": 57.07889277132134
+    },
+    {
+      "frameIndex": 25,
+      "timestampSeconds": 2.5,
+      "dx": -3,
+      "dy": 54,
+      "distance": 54.08326913195984
+    },
+    {
+      "frameIndex": 26,
+      "timestampSeconds": 2.6,
+      "dx": -3,
+      "dy": 54,
+      "distance": 54.08326913195984
+    },
+    {
+      "frameIndex": 27,
+      "timestampSeconds": 2.7,
+      "dx": -3,
+      "dy": 51,
+      "distance": 51.088159097779204
+    },
+    {
+      "frameIndex": 32,
+      "timestampSeconds": 3.2,
+      "dx": 57,
+      "dy": -27,
+      "distance": 63.071388124885914
+    },
+    {
+      "frameIndex": 33,
+      "timestampSeconds": 3.3,
+      "dx": -72,
+      "dy": 75,
+      "distance": 103.96634070698074
+    },
+    {
+      "frameIndex": 43,
+      "timestampSeconds": 4.3,
+      "dx": 51,
+      "dy": 60,
+      "distance": 78.74642849044012
+    },
+    {
+      "frameIndex": 81,
+      "timestampSeconds": 8.1,
+      "dx": 72,
+      "dy": 15,
+      "distance": 73.54590403278758
+    },
+    {
+      "frameIndex": 83,
+      "timestampSeconds": 8.3,
+      "dx": -69,
+      "dy": 90,
+      "distance": 113.4063490286148
+    },
+    {
+      "frameIndex": 85,
+      "timestampSeconds": 8.5,
+      "dx": 3,
+      "dy": -84,
+      "distance": 84.0535543567314
+    },
+    {
+      "frameIndex": 88,
+      "timestampSeconds": 8.8,
+      "dx": 69,
+      "dy": -63,
+      "distance": 93.43446901438462
+    },
+    {
+      "frameIndex": 90,
+      "timestampSeconds": 9,
+      "dx": -66,
+      "dy": 51,
+      "distance": 83.40863264674707
+    },
+    {
+      "frameIndex": 92,
+      "timestampSeconds": 9.2,
+      "dx": 3,
+      "dy": -48,
+      "distance": 48.093658625644196
+    },
+    {
+      "frameIndex": 93,
+      "timestampSeconds": 9.3,
+      "dx": 0,
+      "dy": -51,
+      "distance": 51
+    },
+    {
+      "frameIndex": 94,
+      "timestampSeconds": 9.4,
+      "dx": 0,
+      "dy": -51,
+      "distance": 51
+    },
+    {
+      "frameIndex": 95,
+      "timestampSeconds": 9.5,
+      "dx": 0,
+      "dy": -54,
+      "distance": 54
+    },
+    {
+      "frameIndex": 96,
+      "timestampSeconds": 9.6,
+      "dx": 0,
+      "dy": -51,
+      "distance": 51
+    },
+    {
+      "frameIndex": 98,
+      "timestampSeconds": 9.8,
+      "dx": 3,
+      "dy": -48,
+      "distance": 48.093658625644196
+    },
+    {
+      "frameIndex": 99,
+      "timestampSeconds": 9.9,
+      "dx": 3,
+      "dy": -54,
+      "distance": 54.08326913195984
+    },
+    {
+      "frameIndex": 100,
+      "timestampSeconds": 10,
+      "dx": 3,
+      "dy": -60,
+      "distance": 60.07495318350236
+    },
+    {
+      "frameIndex": 101,
+      "timestampSeconds": 10.1,
+      "dx": 6,
+      "dy": -75,
+      "distance": 75.23961722390672
+    },
+    {
+      "frameIndex": 102,
+      "timestampSeconds": 10.2,
+      "dx": 3,
+      "dy": -84,
+      "distance": 84.0535543567314
+    },
+    {
+      "frameIndex": 103,
+      "timestampSeconds": 10.3,
+      "dx": 3,
+      "dy": -69,
+      "distance": 69.06518659932803
+    },
+    {
+      "frameIndex": 125,
+      "timestampSeconds": 12.5,
+      "dx": -3,
+      "dy": 54,
+      "distance": 54.08326913195984
+    },
+    {
+      "frameIndex": 126,
+      "timestampSeconds": 12.6,
+      "dx": -6,
+      "dy": 66,
+      "distance": 66.27216610312357
+    },
+    {
+      "frameIndex": 127,
+      "timestampSeconds": 12.7,
+      "dx": -6,
+      "dy": 78,
+      "distance": 78.23042886243178
+    },
+    {
+      "frameIndex": 128,
+      "timestampSeconds": 12.8,
+      "dx": -6,
+      "dy": 72,
+      "distance": 72.24956747275377
+    },
+    {
+      "frameIndex": 130,
+      "timestampSeconds": 13,
+      "dx": -63,
+      "dy": -72,
+      "distance": 95.67131231461184
+    },
+    {
+      "frameIndex": 134,
+      "timestampSeconds": 13.4,
+      "dx": 6,
+      "dy": -84,
+      "distance": 84.2140130857092
+    },
+    {
+      "frameIndex": 135,
+      "timestampSeconds": 13.5,
+      "dx": -9,
+      "dy": 87,
+      "distance": 87.46427842267951
+    },
+    {
+      "frameIndex": 136,
+      "timestampSeconds": 13.6,
+      "dx": 69,
+      "dy": -27,
+      "distance": 74.09453421137081
+    },
+    {
+      "frameIndex": 138,
+      "timestampSeconds": 13.8,
+      "dx": -69,
+      "dy": 24,
+      "distance": 73.05477397131553
+    },
+    {
+      "frameIndex": 140,
+      "timestampSeconds": 14,
+      "dx": 45,
+      "dy": 69,
+      "distance": 82.37718130647589
+    },
+    {
+      "frameIndex": 141,
+      "timestampSeconds": 14.1,
+      "dx": -48,
+      "dy": -63,
+      "distance": 79.20227269466452
+    },
+    {
+      "frameIndex": 143,
+      "timestampSeconds": 14.3,
+      "dx": 45,
+      "dy": 69,
+      "distance": 82.37718130647589
+    },
+    {
+      "frameIndex": 144,
+      "timestampSeconds": 14.4,
+      "dx": -63,
+      "dy": -30,
+      "distance": 69.77822009767804
+    },
+    {
+      "frameIndex": 145,
+      "timestampSeconds": 14.5,
+      "dx": 60,
+      "dy": 30,
+      "distance": 67.08203932499369
+    },
+    {
+      "frameIndex": 147,
+      "timestampSeconds": 14.7,
+      "dx": 51,
+      "dy": 63,
+      "distance": 81.05553651663777
+    },
+    {
+      "frameIndex": 149,
+      "timestampSeconds": 14.9,
+      "dx": 27,
+      "dy": -63,
+      "distance": 68.54195795277518
+    },
+    {
+      "frameIndex": 151,
+      "timestampSeconds": 15.1,
+      "dx": -51,
+      "dy": 84,
+      "distance": 98.2700361249552
+    },
+    {
+      "frameIndex": 152,
+      "timestampSeconds": 15.2,
+      "dx": -75,
+      "dy": -60,
+      "distance": 96.04686356149273
+    },
+    {
+      "frameIndex": 153,
+      "timestampSeconds": 15.3,
+      "dx": 81,
+      "dy": -48,
+      "distance": 94.15412895885129
+    },
+    {
+      "frameIndex": 154,
+      "timestampSeconds": 15.4,
+      "dx": -63,
+      "dy": -69,
+      "distance": 93.43446901438462
+    },
+    {
+      "frameIndex": 155,
+      "timestampSeconds": 15.5,
+      "dx": 66,
+      "dy": 3,
+      "distance": 66.06814663663572
+    },
+    {
+      "frameIndex": 156,
+      "timestampSeconds": 15.6,
+      "dx": -66,
+      "dy": 3,
+      "distance": 66.06814663663572
+    },
+    {
+      "frameIndex": 162,
+      "timestampSeconds": 16.2,
+      "dx": -9,
+      "dy": 51,
+      "distance": 51.78802950489621
+    },
+    {
+      "frameIndex": 163,
+      "timestampSeconds": 16.3,
+      "dx": 66,
+      "dy": -72,
+      "distance": 97.67292357659824
+    },
+    {
+      "frameIndex": 176,
+      "timestampSeconds": 17.6,
+      "dx": -72,
+      "dy": 63,
+      "distance": 95.67131231461184
+    },
+    {
+      "frameIndex": 179,
+      "timestampSeconds": 17.9,
+      "dx": 78,
+      "dy": -78,
+      "distance": 110.30865786510141
+    },
+    {
+      "frameIndex": 181,
+      "timestampSeconds": 18.1,
+      "dx": -78,
+      "dy": 72,
+      "distance": 106.15083607772479
+    },
+    {
+      "frameIndex": 182,
+      "timestampSeconds": 18.2,
+      "dx": 81,
+      "dy": -42,
+      "distance": 91.2414379544733
+    },
+    {
+      "frameIndex": 183,
+      "timestampSeconds": 18.3,
+      "dx": -54,
+      "dy": -75,
+      "distance": 92.41753080449618
+    },
+    {
+      "frameIndex": 184,
+      "timestampSeconds": 18.4,
+      "dx": -6,
+      "dy": 66,
+      "distance": 66.27216610312357
+    },
+    {
+      "frameIndex": 185,
+      "timestampSeconds": 18.5,
+      "dx": -3,
+      "dy": 75,
+      "distance": 75.05997601918082
+    },
+    {
+      "frameIndex": 186,
+      "timestampSeconds": 18.6,
+      "dx": -6,
+      "dy": 78,
+      "distance": 78.23042886243178
+    },
+    {
+      "frameIndex": 187,
+      "timestampSeconds": 18.7,
+      "dx": -12,
+      "dy": 75,
+      "distance": 75.95393340703298
+    },
+    {
+      "frameIndex": 188,
+      "timestampSeconds": 18.8,
+      "dx": 87,
+      "dy": 33,
+      "distance": 93.04837451562494
+    },
+    {
+      "frameIndex": 189,
+      "timestampSeconds": 18.9,
+      "dx": -12,
+      "dy": 63,
+      "distance": 64.13267497929586
+    },
+    {
+      "frameIndex": 191,
+      "timestampSeconds": 19.1,
+      "dx": -15,
+      "dy": 60,
+      "distance": 61.84658438426491
+    },
+    {
+      "frameIndex": 194,
+      "timestampSeconds": 19.4,
+      "dx": 69,
+      "dy": -48,
+      "distance": 84.0535543567314
+    },
+    {
+      "frameIndex": 195,
+      "timestampSeconds": 19.5,
+      "dx": -21,
+      "dy": 90,
+      "distance": 92.41753080449618
+    },
+    {
+      "frameIndex": 196,
+      "timestampSeconds": 19.6,
+      "dx": -30,
+      "dy": 66,
+      "distance": 72.49827584156743
+    },
+    {
+      "frameIndex": 201,
+      "timestampSeconds": 20.1,
+      "dx": 9,
+      "dy": -63,
+      "distance": 63.63961030678928
+    },
+    {
+      "frameIndex": 203,
+      "timestampSeconds": 20.3,
+      "dx": 0,
+      "dy": 90,
+      "distance": 90
+    },
+    {
+      "frameIndex": 209,
+      "timestampSeconds": 20.9,
+      "dx": 87,
+      "dy": 12,
+      "distance": 87.82368700982668
+    },
+    {
+      "frameIndex": 210,
+      "timestampSeconds": 21,
+      "dx": -87,
+      "dy": 69,
+      "distance": 111.04053313993049
+    },
+    {
+      "frameIndex": 211,
+      "timestampSeconds": 21.1,
+      "dx": 87,
+      "dy": -57,
+      "distance": 104.0096149401583
+    },
+    {
+      "frameIndex": 213,
+      "timestampSeconds": 21.3,
+      "dx": -87,
+      "dy": 57,
+      "distance": 104.0096149401583
+    },
+    {
+      "frameIndex": 224,
+      "timestampSeconds": 22.4,
+      "dx": 87,
+      "dy": -30,
+      "distance": 92.02716990106781
+    },
+    {
+      "frameIndex": 226,
+      "timestampSeconds": 22.6,
+      "dx": -87,
+      "dy": 24,
+      "distance": 90.24965373894794
+    },
+    {
+      "frameIndex": 229,
+      "timestampSeconds": 22.9,
+      "dx": 87,
+      "dy": -60,
+      "distance": 105.68348972285122
+    },
+    {
+      "frameIndex": 230,
+      "timestampSeconds": 23,
+      "dx": -84,
+      "dy": 27,
+      "distance": 88.23264701911646
+    },
+    {
+      "frameIndex": 233,
+      "timestampSeconds": 23.3,
+      "dx": 87,
+      "dy": -54,
+      "distance": 102.39628899525607
+    },
+    {
+      "frameIndex": 234,
+      "timestampSeconds": 23.4,
+      "dx": -84,
+      "dy": 51,
+      "distance": 98.2700361249552
+    },
+    {
+      "frameIndex": 240,
+      "timestampSeconds": 24,
+      "dx": 84,
+      "dy": -27,
+      "distance": 88.23264701911646
+    },
+    {
+      "frameIndex": 241,
+      "timestampSeconds": 24.1,
+      "dx": -84,
+      "dy": 51,
+      "distance": 98.2700361249552
+    },
+    {
+      "frameIndex": 242,
+      "timestampSeconds": 24.2,
+      "dx": 87,
+      "dy": -51,
+      "distance": 100.84641788382967
+    },
+    {
+      "frameIndex": 244,
+      "timestampSeconds": 24.4,
+      "dx": -84,
+      "dy": 54,
+      "distance": 99.85990186255943
+    },
+    {
+      "frameIndex": 246,
+      "timestampSeconds": 24.6,
+      "dx": 84,
+      "dy": -57,
+      "distance": 101.51354589413178
+    },
+    {
+      "frameIndex": 247,
+      "timestampSeconds": 24.7,
+      "dx": -81,
+      "dy": 57,
+      "distance": 99.04544411531506
+    },
+    {
+      "frameIndex": 248,
+      "timestampSeconds": 24.8,
+      "dx": 81,
+      "dy": -54,
+      "distance": 97.3498844375277
+    },
+    {
+      "frameIndex": 250,
+      "timestampSeconds": 25,
+      "dx": -84,
+      "dy": 57,
+      "distance": 101.51354589413178
+    },
+    {
+      "frameIndex": 256,
+      "timestampSeconds": 25.6,
+      "dx": 6,
+      "dy": -78,
+      "distance": 78.23042886243178
+    },
+    {
+      "frameIndex": 257,
+      "timestampSeconds": 25.7,
+      "dx": -3,
+      "dy": 66,
+      "distance": 66.06814663663572
+    },
+    {
+      "frameIndex": 258,
+      "timestampSeconds": 25.8,
+      "dx": -18,
+      "dy": -78,
+      "distance": 80.049984384758
+    },
+    {
+      "frameIndex": 259,
+      "timestampSeconds": 25.9,
+      "dx": -9,
+      "dy": 54,
+      "distance": 54.74486277268398
+    },
+    {
+      "frameIndex": 260,
+      "timestampSeconds": 26,
+      "dx": -9,
+      "dy": 51,
+      "distance": 51.78802950489621
+    },
+    {
+      "frameIndex": 263,
+      "timestampSeconds": 26.3,
+      "dx": 72,
+      "dy": -21,
+      "distance": 75
+    },
+    {
+      "frameIndex": 269,
+      "timestampSeconds": 26.9,
+      "dx": -27,
+      "dy": -72,
+      "distance": 76.89603370785778
+    },
+    {
+      "frameIndex": 270,
+      "timestampSeconds": 27,
+      "dx": -69,
+      "dy": 54,
+      "distance": 87.6184911990614
+    },
+    {
+      "frameIndex": 272,
+      "timestampSeconds": 27.2,
+      "dx": 63,
+      "dy": 75,
+      "distance": 97.94896630388705
+    },
+    {
+      "frameIndex": 273,
+      "timestampSeconds": 27.3,
+      "dx": 63,
+      "dy": 15,
+      "distance": 64.76109943476871
+    },
+    {
+      "frameIndex": 274,
+      "timestampSeconds": 27.4,
+      "dx": -66,
+      "dy": 90,
+      "distance": 111.60645142642964
+    },
+    {
+      "frameIndex": 340,
+      "timestampSeconds": 34,
+      "dx": -21,
+      "dy": -87,
+      "distance": 89.49860334105779
+    },
+    {
+      "frameIndex": 343,
+      "timestampSeconds": 34.3,
+      "dx": 69,
+      "dy": -51,
+      "distance": 85.80209787645055
+    },
+    {
+      "frameIndex": 346,
+      "timestampSeconds": 34.6,
+      "dx": 12,
+      "dy": -60,
+      "distance": 61.18823416311342
+    },
+    {
+      "frameIndex": 352,
+      "timestampSeconds": 35.2,
+      "dx": -87,
+      "dy": 21,
+      "distance": 89.49860334105779
+    },
+    {
+      "frameIndex": 353,
+      "timestampSeconds": 35.3,
+      "dx": 72,
+      "dy": 87,
+      "distance": 112.92918134831227
+    },
+    {
+      "frameIndex": 354,
+      "timestampSeconds": 35.4,
+      "dx": 0,
+      "dy": 66,
+      "distance": 66
+    }
+  ],
+  "note": "Statistical outliers require review. They are not proof of tracking failure."
+}

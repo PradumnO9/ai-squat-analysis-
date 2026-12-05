@@ -1,0 +1,1636 @@
+{
+  "reportVersion": "1.0.0",
+  "generatedAt": "2026-12-04T14:57:42.226Z",
+  "video": {
+    "totalFrames": 367,
+    "analyzedFrames": 367,
+    "failedFrames": 0,
+    "framesPerSecond": 10,
+    "durationSeconds": 36.7
+  },
+  "summary": {
+    "repetitionsDetected": 6,
+    "overallStatus": "partial_assessment",
+    "note": "Some squat criteria cannot be assessed reliably from the available side-view landmarks. No unsupported pass/fail conclusions are made."
+  },
+  "trackingQuality": {
+    "barbellTransitions": 366,
+    "medianMovementPixels": 12,
+    "suspiciousMovementCount": 101,
+    "suspiciousMovements": [
+      {
+        "frameIndex": 22,
+        "timestampSeconds": 2.2,
+        "dx": -54,
+        "dy": 81,
+        "distance": 97.3498844375277
+      },
+      {
+        "frameIndex": 23,
+        "timestampSeconds": 2.3,
+        "dx": 48,
+        "dy": 15,
+        "distance": 50.28916384272063
+      },
+      {
+        "frameIndex": 24,
+        "timestampSeconds": 2.4,
+        "dx": -3,
+        "dy": 57,
+        "distance": 57.07889277132134
+      },
+      {
+        "frameIndex": 25,
+        "timestampSeconds": 2.5,
+        "dx": -3,
+        "dy": 54,
+        "distance": 54.08326913195984
+      },
+      {
+        "frameIndex": 26,
+        "timestampSeconds": 2.6,
+        "dx": -3,
+        "dy": 54,
+        "distance": 54.08326913195984
+      },
+      {
+        "frameIndex": 27,
+        "timestampSeconds": 2.7,
+        "dx": -3,
+        "dy": 51,
+        "distance": 51.088159097779204
+      },
+      {
+        "frameIndex": 32,
+        "timestampSeconds": 3.2,
+        "dx": 57,
+        "dy": -27,
+        "distance": 63.071388124885914
+      },
+      {
+        "frameIndex": 33,
+        "timestampSeconds": 3.3,
+        "dx": -72,
+        "dy": 75,
+        "distance": 103.96634070698074
+      },
+      {
+        "frameIndex": 43,
+        "timestampSeconds": 4.3,
+        "dx": 51,
+        "dy": 60,
+        "distance": 78.74642849044012
+      },
+      {
+        "frameIndex": 81,
+        "timestampSeconds": 8.1,
+        "dx": 72,
+        "dy": 15,
+        "distance": 73.54590403278758
+      },
+      {
+        "frameIndex": 83,
+        "timestampSeconds": 8.3,
+        "dx": -69,
+        "dy": 90,
+        "distance": 113.4063490286148
+      },
+      {
+        "frameIndex": 85,
+        "timestampSeconds": 8.5,
+        "dx": 3,
+        "dy": -84,
+        "distance": 84.0535543567314
+      },
+      {
+        "frameIndex": 88,
+        "timestampSeconds": 8.8,
+        "dx": 69,
+        "dy": -63,
+        "distance": 93.43446901438462
+      },
+      {
+        "frameIndex": 90,
+        "timestampSeconds": 9,
+        "dx": -66,
+        "dy": 51,
+        "distance": 83.40863264674707
+      },
+      {
+        "frameIndex": 92,
+        "timestampSeconds": 9.2,
+        "dx": 3,
+        "dy": -48,
+        "distance": 48.093658625644196
+      },
+      {
+        "frameIndex": 93,
+        "timestampSeconds": 9.3,
+        "dx": 0,
+        "dy": -51,
+        "distance": 51
+      },
+      {
+        "frameIndex": 94,
+        "timestampSeconds": 9.4,
+        "dx": 0,
+        "dy": -51,
+        "distance": 51
+      },
+      {
+        "frameIndex": 95,
+        "timestampSeconds": 9.5,
+        "dx": 0,
+        "dy": -54,
+        "distance": 54
+      },
+      {
+        "frameIndex": 96,
+        "timestampSeconds": 9.6,
+        "dx": 0,
+        "dy": -51,
+        "distance": 51
+      },
+      {
+        "frameIndex": 98,
+        "timestampSeconds": 9.8,
+        "dx": 3,
+        "dy": -48,
+        "distance": 48.093658625644196
+      },
+      {
+        "frameIndex": 99,
+        "timestampSeconds": 9.9,
+        "dx": 3,
+        "dy": -54,
+        "distance": 54.08326913195984
+      },
+      {
+        "frameIndex": 100,
+        "timestampSeconds": 10,
+        "dx": 3,
+        "dy": -60,
+        "distance": 60.07495318350236
+      },
+      {
+        "frameIndex": 101,
+        "timestampSeconds": 10.1,
+        "dx": 6,
+        "dy": -75,
+        "distance": 75.23961722390672
+      },
+      {
+        "frameIndex": 102,
+        "timestampSeconds": 10.2,
+        "dx": 3,
+        "dy": -84,
+        "distance": 84.0535543567314
+      },
+      {
+        "frameIndex": 103,
+        "timestampSeconds": 10.3,
+        "dx": 3,
+        "dy": -69,
+        "distance": 69.06518659932803
+      },
+      {
+        "frameIndex": 125,
+        "timestampSeconds": 12.5,
+        "dx": -3,
+        "dy": 54,
+        "distance": 54.08326913195984
+      },
+      {
+        "frameIndex": 126,
+        "timestampSeconds": 12.6,
+        "dx": -6,
+        "dy": 66,
+        "distance": 66.27216610312357
+      },
+      {
+        "frameIndex": 127,
+        "timestampSeconds": 12.7,
+        "dx": -6,
+        "dy": 78,
+        "distance": 78.23042886243178
+      },
+      {
+        "frameIndex": 128,
+        "timestampSeconds": 12.8,
+        "dx": -6,
+        "dy": 72,
+        "distance": 72.24956747275377
+      },
+      {
+        "frameIndex": 130,
+        "timestampSeconds": 13,
+        "dx": -63,
+        "dy": -72,
+        "distance": 95.67131231461184
+      },
+      {
+        "frameIndex": 134,
+        "timestampSeconds": 13.4,
+        "dx": 6,
+        "dy": -84,
+        "distance": 84.2140130857092
+      },
+      {
+        "frameIndex": 135,
+        "timestampSeconds": 13.5,
+        "dx": -9,
+        "dy": 87,
+        "distance": 87.46427842267951
+      },
+      {
+        "frameIndex": 136,
+        "timestampSeconds": 13.6,
+        "dx": 69,
+        "dy": -27,
+        "distance": 74.09453421137081
+      },
+      {
+        "frameIndex": 138,
+        "timestampSeconds": 13.8,
+        "dx": -69,
+        "dy": 24,
+        "distance": 73.05477397131553
+      },
+      {
+        "frameIndex": 140,
+        "timestampSeconds": 14,
+        "dx": 45,
+        "dy": 69,
+        "distance": 82.37718130647589
+      },
+      {
+        "frameIndex": 141,
+        "timestampSeconds": 14.1,
+        "dx": -48,
+        "dy": -63,
+        "distance": 79.20227269466452
+      },
+      {
+        "frameIndex": 143,
+        "timestampSeconds": 14.3,
+        "dx": 45,
+        "dy": 69,
+        "distance": 82.37718130647589
+      },
+      {
+        "frameIndex": 144,
+        "timestampSeconds": 14.4,
+        "dx": -63,
+        "dy": -30,
+        "distance": 69.77822009767804
+      },
+      {
+        "frameIndex": 145,
+        "timestampSeconds": 14.5,
+        "dx": 60,
+        "dy": 30,
+        "distance": 67.08203932499369
+      },
+      {
+        "frameIndex": 147,
+        "timestampSeconds": 14.7,
+        "dx": 51,
+        "dy": 63,
+        "distance": 81.05553651663777
+      },
+      {
+        "frameIndex": 149,
+        "timestampSeconds": 14.9,
+        "dx": 27,
+        "dy": -63,
+        "distance": 68.54195795277518
+      },
+      {
+        "frameIndex": 151,
+        "timestampSeconds": 15.1,
+        "dx": -51,
+        "dy": 84,
+        "distance": 98.2700361249552
+      },
+      {
+        "frameIndex": 152,
+        "timestampSeconds": 15.2,
+        "dx": -75,
+        "dy": -60,
+        "distance": 96.04686356149273
+      },
+      {
+        "frameIndex": 153,
+        "timestampSeconds": 15.3,
+        "dx": 81,
+        "dy": -48,
+        "distance": 94.15412895885129
+      },
+      {
+        "frameIndex": 154,
+        "timestampSeconds": 15.4,
+        "dx": -63,
+        "dy": -69,
+        "distance": 93.43446901438462
+      },
+      {
+        "frameIndex": 155,
+        "timestampSeconds": 15.5,
+        "dx": 66,
+        "dy": 3,
+        "distance": 66.06814663663572
+      },
+      {
+        "frameIndex": 156,
+        "timestampSeconds": 15.6,
+        "dx": -66,
+        "dy": 3,
+        "distance": 66.06814663663572
+      },
+      {
+        "frameIndex": 162,
+        "timestampSeconds": 16.2,
+        "dx": -9,
+        "dy": 51,
+        "distance": 51.78802950489621
+      },
+      {
+        "frameIndex": 163,
+        "timestampSeconds": 16.3,
+        "dx": 66,
+        "dy": -72,
+        "distance": 97.67292357659824
+      },
+      {
+        "frameIndex": 176,
+        "timestampSeconds": 17.6,
+        "dx": -72,
+        "dy": 63,
+        "distance": 95.67131231461184
+      },
+      {
+        "frameIndex": 179,
+        "timestampSeconds": 17.9,
+        "dx": 78,
+        "dy": -78,
+        "distance": 110.30865786510141
+      },
+      {
+        "frameIndex": 181,
+        "timestampSeconds": 18.1,
+        "dx": -78,
+        "dy": 72,
+        "distance": 106.15083607772479
+      },
+      {
+        "frameIndex": 182,
+        "timestampSeconds": 18.2,
+        "dx": 81,
+        "dy": -42,
+        "distance": 91.2414379544733
+      },
+      {
+        "frameIndex": 183,
+        "timestampSeconds": 18.3,
+        "dx": -54,
+        "dy": -75,
+        "distance": 92.41753080449618
+      },
+      {
+        "frameIndex": 184,
+        "timestampSeconds": 18.4,
+        "dx": -6,
+        "dy": 66,
+        "distance": 66.27216610312357
+      },
+      {
+        "frameIndex": 185,
+        "timestampSeconds": 18.5,
+        "dx": -3,
+        "dy": 75,
+        "distance": 75.05997601918082
+      },
+      {
+        "frameIndex": 186,
+        "timestampSeconds": 18.6,
+        "dx": -6,
+        "dy": 78,
+        "distance": 78.23042886243178
+      },
+      {
+        "frameIndex": 187,
+        "timestampSeconds": 18.7,
+        "dx": -12,
+        "dy": 75,
+        "distance": 75.95393340703298
+      },
+      {
+        "frameIndex": 188,
+        "timestampSeconds": 18.8,
+        "dx": 87,
+        "dy": 33,
+        "distance": 93.04837451562494
+      },
+      {
+        "frameIndex": 189,
+        "timestampSeconds": 18.9,
+        "dx": -12,
+        "dy": 63,
+        "distance": 64.13267497929586
+      },
+      {
+        "frameIndex": 191,
+        "timestampSeconds": 19.1,
+        "dx": -15,
+        "dy": 60,
+        "distance": 61.84658438426491
+      },
+      {
+        "frameIndex": 194,
+        "timestampSeconds": 19.4,
+        "dx": 69,
+        "dy": -48,
+        "distance": 84.0535543567314
+      },
+      {
+        "frameIndex": 195,
+        "timestampSeconds": 19.5,
+        "dx": -21,
+        "dy": 90,
+        "distance": 92.41753080449618
+      },
+      {
+        "frameIndex": 196,
+        "timestampSeconds": 19.6,
+        "dx": -30,
+        "dy": 66,
+        "distance": 72.49827584156743
+      },
+      {
+        "frameIndex": 201,
+        "timestampSeconds": 20.1,
+        "dx": 9,
+        "dy": -63,
+        "distance": 63.63961030678928
+      },
+      {
+        "frameIndex": 203,
+        "timestampSeconds": 20.3,
+        "dx": 0,
+        "dy": 90,
+        "distance": 90
+      },
+      {
+        "frameIndex": 209,
+        "timestampSeconds": 20.9,
+        "dx": 87,
+        "dy": 12,
+        "distance": 87.82368700982668
+      },
+      {
+        "frameIndex": 210,
+        "timestampSeconds": 21,
+        "dx": -87,
+        "dy": 69,
+        "distance": 111.04053313993049
+      },
+      {
+        "frameIndex": 211,
+        "timestampSeconds": 21.1,
+        "dx": 87,
+        "dy": -57,
+        "distance": 104.0096149401583
+      },
+      {
+        "frameIndex": 213,
+        "timestampSeconds": 21.3,
+        "dx": -87,
+        "dy": 57,
+        "distance": 104.0096149401583
+      },
+      {
+        "frameIndex": 224,
+        "timestampSeconds": 22.4,
+        "dx": 87,
+        "dy": -30,
+        "distance": 92.02716990106781
+      },
+      {
+        "frameIndex": 226,
+        "timestampSeconds": 22.6,
+        "dx": -87,
+        "dy": 24,
+        "distance": 90.24965373894794
+      },
+      {
+        "frameIndex": 229,
+        "timestampSeconds": 22.9,
+        "dx": 87,
+        "dy": -60,
+        "distance": 105.68348972285122
+      },
+      {
+        "frameIndex": 230,
+        "timestampSeconds": 23,
+        "dx": -84,
+        "dy": 27,
+        "distance": 88.23264701911646
+      },
+      {
+        "frameIndex": 233,
+        "timestampSeconds": 23.3,
+        "dx": 87,
+        "dy": -54,
+        "distance": 102.39628899525607
+      },
+      {
+        "frameIndex": 234,
+        "timestampSeconds": 23.4,
+        "dx": -84,
+        "dy": 51,
+        "distance": 98.2700361249552
+      },
+      {
+        "frameIndex": 240,
+        "timestampSeconds": 24,
+        "dx": 84,
+        "dy": -27,
+        "distance": 88.23264701911646
+      },
+      {
+        "frameIndex": 241,
+        "timestampSeconds": 24.1,
+        "dx": -84,
+        "dy": 51,
+        "distance": 98.2700361249552
+      },
+      {
+        "frameIndex": 242,
+        "timestampSeconds": 24.2,
+        "dx": 87,
+        "dy": -51,
+        "distance": 100.84641788382967
+      },
+      {
+        "frameIndex": 244,
+        "timestampSeconds": 24.4,
+        "dx": -84,
+        "dy": 54,
+        "distance": 99.85990186255943
+      },
+      {
+        "frameIndex": 246,
+        "timestampSeconds": 24.6,
+        "dx": 84,
+        "dy": -57,
+        "distance": 101.51354589413178
+      },
+      {
+        "frameIndex": 247,
+        "timestampSeconds": 24.7,
+        "dx": -81,
+        "dy": 57,
+        "distance": 99.04544411531506
+      },
+      {
+        "frameIndex": 248,
+        "timestampSeconds": 24.8,
+        "dx": 81,
+        "dy": -54,
+        "distance": 97.3498844375277
+      },
+      {
+        "frameIndex": 250,
+        "timestampSeconds": 25,
+        "dx": -84,
+        "dy": 57,
+        "distance": 101.51354589413178
+      },
+      {
+        "frameIndex": 256,
+        "timestampSeconds": 25.6,
+        "dx": 6,
+        "dy": -78,
+        "distance": 78.23042886243178
+      },
+      {
+        "frameIndex": 257,
+        "timestampSeconds": 25.7,
+        "dx": -3,
+        "dy": 66,
+        "distance": 66.06814663663572
+      },
+      {
+        "frameIndex": 258,
+        "timestampSeconds": 25.8,
+        "dx": -18,
+        "dy": -78,
+        "distance": 80.049984384758
+      },
+      {
+        "frameIndex": 259,
+        "timestampSeconds": 25.9,
+        "dx": -9,
+        "dy": 54,
+        "distance": 54.74486277268398
+      },
+      {
+        "frameIndex": 260,
+        "timestampSeconds": 26,
+        "dx": -9,
+        "dy": 51,
+        "distance": 51.78802950489621
+      },
+      {
+        "frameIndex": 263,
+        "timestampSeconds": 26.3,
+        "dx": 72,
+        "dy": -21,
+        "distance": 75
+      },
+      {
+        "frameIndex": 269,
+        "timestampSeconds": 26.9,
+        "dx": -27,
+        "dy": -72,
+        "distance": 76.89603370785778
+      },
+      {
+        "frameIndex": 270,
+        "timestampSeconds": 27,
+        "dx": -69,
+        "dy": 54,
+        "distance": 87.6184911990614
+      },
+      {
+        "frameIndex": 272,
+        "timestampSeconds": 27.2,
+        "dx": 63,
+        "dy": 75,
+        "distance": 97.94896630388705
+      },
+      {
+        "frameIndex": 273,
+        "timestampSeconds": 27.3,
+        "dx": 63,
+        "dy": 15,
+        "distance": 64.76109943476871
+      },
+      {
+        "frameIndex": 274,
+        "timestampSeconds": 27.4,
+        "dx": -66,
+        "dy": 90,
+        "distance": 111.60645142642964
+      },
+      {
+        "frameIndex": 340,
+        "timestampSeconds": 34,
+        "dx": -21,
+        "dy": -87,
+        "distance": 89.49860334105779
+      },
+      {
+        "frameIndex": 343,
+        "timestampSeconds": 34.3,
+        "dx": 69,
+        "dy": -51,
+        "distance": 85.80209787645055
+      },
+      {
+        "frameIndex": 346,
+        "timestampSeconds": 34.6,
+        "dx": 12,
+        "dy": -60,
+        "distance": 61.18823416311342
+      },
+      {
+        "frameIndex": 352,
+        "timestampSeconds": 35.2,
+        "dx": -87,
+        "dy": 21,
+        "distance": 89.49860334105779
+      },
+      {
+        "frameIndex": 353,
+        "timestampSeconds": 35.3,
+        "dx": 72,
+        "dy": 87,
+        "distance": 112.92918134831227
+      },
+      {
+        "frameIndex": 354,
+        "timestampSeconds": 35.4,
+        "dx": 0,
+        "dy": 66,
+        "distance": 66
+      }
+    ],
+    "note": "Statistical outliers require review. They are not proof of tracking failure."
+  },
+  "barbellTracking": {
+    "totalFrames": 367,
+    "trackedFrames": 367,
+    "lowSimilarityFrames": 0
+  },
+  "repetitions": [
+    {
+      "repetition": 1,
+      "timing": {
+        "startSeconds": 0,
+        "bottomSeconds": 3.8,
+        "endSeconds": 5.3
+      },
+      "findings": [
+        {
+          "criterionId": "squat_depth",
+          "criterion": "Squat depth",
+          "status": "cannot_assess",
+          "timestampSeconds": 3.8,
+          "observed": {
+            "side": "left",
+            "estimatedHipJoint": {
+              "x": 539.44,
+              "y": 1221.34,
+              "confidence": 0.524
+            },
+            "estimatedKneeJoint": {
+              "x": 691.7,
+              "y": 1275.35,
+              "confidence": 0.491
+            },
+            "hipToKneeJointVerticalDifferencePixels": -54.01
+          },
+          "explanation": "The reference compares the hip with the top of the patella. The available pose model provides an estimated knee-joint center, not the top of the patella. Therefore the required anatomical comparison cannot be established from these landmarks alone.",
+          "feedback": "Record a clear side-view video with the hip and kneecap visible. No depth pass or fail conclusion is made for this repetition.",
+          "source": {
+            "document": "AI_Engineer_Hiring_Assignment.pdf",
+            "section": "Squat Depth - Safety and Importance",
+            "page": 18,
+            "figure": "Figure 2-1"
+          },
+          "uncertainty": "High: patella top is not directly detected."
+        },
+        {
+          "criterionId": "torso_angle",
+          "criterion": "Torso angle",
+          "status": "cannot_assess",
+          "timestampSeconds": 3.8,
+          "observed": {
+            "side": "right",
+            "torsoAngleFromVerticalDegrees": 19.44,
+            "shoulder": {
+              "x": 547.4,
+              "y": 1044.18,
+              "confidence": 0.668
+            },
+            "hip": {
+              "x": 483.19,
+              "y": 1226.13,
+              "confidence": 0.6
+            }
+          },
+          "explanation": "The estimated torso angle relative to vertical is 19.44 degrees. This is a two-dimensional image measurement, not a complete assessment of spinal position or squat technique. The reference does not establish a universal acceptable angle threshold.",
+          "feedback": "Review the torso position alongside the bar position and balance. This measurement alone does not establish whether the technique meets the reference standard.",
+          "source": {
+            "document": "AI_Engineer_Hiring_Assignment.pdf",
+            "section": "Squat mechanics and balance",
+            "page": 14
+          },
+          "uncertainty": "Moderate to high: the angle depends on camera alignment and estimated shoulder and hip landmarks."
+        },
+        {
+          "criterionId": "bar_path",
+          "criterion": "Bar path",
+          "status": "cannot_assess",
+          "timestampSeconds": 3.8,
+          "observed": {
+            "barbellPosition": {
+              "x": 28,
+              "y": 997
+            }
+          },
+          "explanation": "The barbell position was tracked, but reliable foot landmarks were unavailable. Bar alignment with the middle of the foot cannot be assessed.",
+          "feedback": "Record a clear side-view video with the feet and barbell fully visible so their alignment can be evaluated.",
+          "source": {
+            "document": "AI_Engineer_Hiring_Assignment.pdf",
+            "section": "Squat mechanics and balance",
+            "page": 14
+          },
+          "uncertainty": "Heel and foot-index landmarks were unavailable. Ankle confidence was below the configured confidence threshold. Bar-to-midfoot alignment cannot be established reliably."
+        }
+      ],
+      "trackingWarnings": [
+        {
+          "timestampSeconds": 2.2,
+          "frameIndex": 22,
+          "movementPixels": 97.35,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 2.3,
+          "frameIndex": 23,
+          "movementPixels": 50.29,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 2.4,
+          "frameIndex": 24,
+          "movementPixels": 57.08,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 2.5,
+          "frameIndex": 25,
+          "movementPixels": 54.08,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 2.6,
+          "frameIndex": 26,
+          "movementPixels": 54.08,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 2.7,
+          "frameIndex": 27,
+          "movementPixels": 51.09,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 3.2,
+          "frameIndex": 32,
+          "movementPixels": 63.07,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 3.3,
+          "frameIndex": 33,
+          "movementPixels": 103.97,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 4.3,
+          "frameIndex": 43,
+          "movementPixels": 78.75,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        }
+      ]
+    },
+    {
+      "repetition": 2,
+      "timing": {
+        "startSeconds": 7.6,
+        "bottomSeconds": 9,
+        "endSeconds": 10
+      },
+      "findings": [
+        {
+          "criterionId": "squat_depth",
+          "criterion": "Squat depth",
+          "status": "cannot_assess",
+          "timestampSeconds": 9,
+          "explanation": "Hip and knee landmarks were not both reliable on the same side."
+        },
+        {
+          "criterionId": "torso_angle",
+          "criterion": "Torso angle",
+          "status": "cannot_assess",
+          "timestampSeconds": 9,
+          "observed": {
+            "side": "left",
+            "torsoAngleFromVerticalDegrees": 51.12,
+            "shoulder": {
+              "x": 616.59,
+              "y": 1025.32,
+              "confidence": 0.363
+            },
+            "hip": {
+              "x": 334.84,
+              "y": 1252.51,
+              "confidence": 0.313
+            }
+          },
+          "explanation": "The estimated torso angle relative to vertical is 51.12 degrees. This is a two-dimensional image measurement, not a complete assessment of spinal position or squat technique. The reference does not establish a universal acceptable angle threshold.",
+          "feedback": "Review the torso position alongside the bar position and balance. This measurement alone does not establish whether the technique meets the reference standard.",
+          "source": {
+            "document": "AI_Engineer_Hiring_Assignment.pdf",
+            "section": "Squat mechanics and balance",
+            "page": 14
+          },
+          "uncertainty": "Moderate to high: the angle depends on camera alignment and estimated shoulder and hip landmarks."
+        },
+        {
+          "criterionId": "bar_path",
+          "criterion": "Bar path",
+          "status": "cannot_assess",
+          "timestampSeconds": 9,
+          "observed": {
+            "barbellPosition": {
+              "x": 67,
+              "y": 991
+            }
+          },
+          "explanation": "The barbell position was tracked, but reliable foot landmarks were unavailable. Bar alignment with the middle of the foot cannot be assessed.",
+          "feedback": "Record a clear side-view video with the feet and barbell fully visible so their alignment can be evaluated.",
+          "source": {
+            "document": "AI_Engineer_Hiring_Assignment.pdf",
+            "section": "Squat mechanics and balance",
+            "page": 14
+          },
+          "uncertainty": "Heel and foot-index landmarks were unavailable. Ankle confidence was below the configured confidence threshold. Bar-to-midfoot alignment cannot be established reliably."
+        }
+      ],
+      "trackingWarnings": [
+        {
+          "timestampSeconds": 8.1,
+          "frameIndex": 81,
+          "movementPixels": 73.55,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 8.3,
+          "frameIndex": 83,
+          "movementPixels": 113.41,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 8.5,
+          "frameIndex": 85,
+          "movementPixels": 84.05,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 8.8,
+          "frameIndex": 88,
+          "movementPixels": 93.43,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 9,
+          "frameIndex": 90,
+          "movementPixels": 83.41,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 9.2,
+          "frameIndex": 92,
+          "movementPixels": 48.09,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 9.3,
+          "frameIndex": 93,
+          "movementPixels": 51,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 9.4,
+          "frameIndex": 94,
+          "movementPixels": 51,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 9.5,
+          "frameIndex": 95,
+          "movementPixels": 54,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 9.6,
+          "frameIndex": 96,
+          "movementPixels": 51,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 9.8,
+          "frameIndex": 98,
+          "movementPixels": 48.09,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 9.9,
+          "frameIndex": 99,
+          "movementPixels": 54.08,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 10,
+          "frameIndex": 100,
+          "movementPixels": 60.07,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        }
+      ]
+    },
+    {
+      "repetition": 3,
+      "timing": {
+        "startSeconds": 12.7,
+        "bottomSeconds": 13.8,
+        "endSeconds": 14.9
+      },
+      "findings": [
+        {
+          "criterionId": "squat_depth",
+          "criterion": "Squat depth",
+          "status": "cannot_assess",
+          "timestampSeconds": 13.8,
+          "observed": {
+            "side": "left",
+            "estimatedHipJoint": {
+              "x": 588.79,
+              "y": 1162.71,
+              "confidence": 0.527
+            },
+            "estimatedKneeJoint": {
+              "x": 713.74,
+              "y": 1194.5,
+              "confidence": 0.594
+            },
+            "hipToKneeJointVerticalDifferencePixels": -31.79
+          },
+          "explanation": "The reference compares the hip with the top of the patella. The available pose model provides an estimated knee-joint center, not the top of the patella. Therefore the required anatomical comparison cannot be established from these landmarks alone.",
+          "feedback": "Record a clear side-view video with the hip and kneecap visible. No depth pass or fail conclusion is made for this repetition.",
+          "source": {
+            "document": "AI_Engineer_Hiring_Assignment.pdf",
+            "section": "Squat Depth - Safety and Importance",
+            "page": 18,
+            "figure": "Figure 2-1"
+          },
+          "uncertainty": "High: patella top is not directly detected."
+        },
+        {
+          "criterionId": "torso_angle",
+          "criterion": "Torso angle",
+          "status": "cannot_assess",
+          "timestampSeconds": 13.8,
+          "observed": {
+            "side": "right",
+            "torsoAngleFromVerticalDegrees": 9.12,
+            "shoulder": {
+              "x": 560.32,
+              "y": 988.08,
+              "confidence": 0.718
+            },
+            "hip": {
+              "x": 531.2,
+              "y": 1169.52,
+              "confidence": 0.552
+            }
+          },
+          "explanation": "The estimated torso angle relative to vertical is 9.12 degrees. This is a two-dimensional image measurement, not a complete assessment of spinal position or squat technique. The reference does not establish a universal acceptable angle threshold.",
+          "feedback": "Review the torso position alongside the bar position and balance. This measurement alone does not establish whether the technique meets the reference standard.",
+          "source": {
+            "document": "AI_Engineer_Hiring_Assignment.pdf",
+            "section": "Squat mechanics and balance",
+            "page": 14
+          },
+          "uncertainty": "Moderate to high: the angle depends on camera alignment and estimated shoulder and hip landmarks."
+        },
+        {
+          "criterionId": "bar_path",
+          "criterion": "Bar path",
+          "status": "cannot_assess",
+          "timestampSeconds": 13.8,
+          "observed": {
+            "barbellPosition": {
+              "x": 43,
+              "y": 391
+            }
+          },
+          "explanation": "The barbell position was tracked, but reliable foot landmarks were unavailable. Bar alignment with the middle of the foot cannot be assessed.",
+          "feedback": "Record a clear side-view video with the feet and barbell fully visible so their alignment can be evaluated.",
+          "source": {
+            "document": "AI_Engineer_Hiring_Assignment.pdf",
+            "section": "Squat mechanics and balance",
+            "page": 14
+          },
+          "uncertainty": "Heel and foot-index landmarks were unavailable. Ankle confidence was below the configured confidence threshold. Bar-to-midfoot alignment cannot be established reliably."
+        }
+      ],
+      "trackingWarnings": [
+        {
+          "timestampSeconds": 12.7,
+          "frameIndex": 127,
+          "movementPixels": 78.23,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 12.8,
+          "frameIndex": 128,
+          "movementPixels": 72.25,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 13,
+          "frameIndex": 130,
+          "movementPixels": 95.67,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 13.4,
+          "frameIndex": 134,
+          "movementPixels": 84.21,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 13.5,
+          "frameIndex": 135,
+          "movementPixels": 87.46,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 13.6,
+          "frameIndex": 136,
+          "movementPixels": 74.09,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 13.8,
+          "frameIndex": 138,
+          "movementPixels": 73.05,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 14,
+          "frameIndex": 140,
+          "movementPixels": 82.38,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 14.1,
+          "frameIndex": 141,
+          "movementPixels": 79.2,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 14.3,
+          "frameIndex": 143,
+          "movementPixels": 82.38,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 14.4,
+          "frameIndex": 144,
+          "movementPixels": 69.78,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 14.5,
+          "frameIndex": 145,
+          "movementPixels": 67.08,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 14.7,
+          "frameIndex": 147,
+          "movementPixels": 81.06,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 14.9,
+          "frameIndex": 149,
+          "movementPixels": 68.54,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        }
+      ]
+    },
+    {
+      "repetition": 4,
+      "timing": {
+        "startSeconds": 18.4,
+        "bottomSeconds": 19.7,
+        "endSeconds": 21.2
+      },
+      "findings": [
+        {
+          "criterionId": "squat_depth",
+          "criterion": "Squat depth",
+          "status": "cannot_assess",
+          "timestampSeconds": 19.7,
+          "observed": {
+            "side": "left",
+            "estimatedHipJoint": {
+              "x": 551.17,
+              "y": 1226.22,
+              "confidence": 0.523
+            },
+            "estimatedKneeJoint": {
+              "x": 708.82,
+              "y": 1239.28,
+              "confidence": 0.679
+            },
+            "hipToKneeJointVerticalDifferencePixels": -13.06
+          },
+          "explanation": "The reference compares the hip with the top of the patella. The available pose model provides an estimated knee-joint center, not the top of the patella. Therefore the required anatomical comparison cannot be established from these landmarks alone.",
+          "feedback": "Record a clear side-view video with the hip and kneecap visible. No depth pass or fail conclusion is made for this repetition.",
+          "source": {
+            "document": "AI_Engineer_Hiring_Assignment.pdf",
+            "section": "Squat Depth - Safety and Importance",
+            "page": 18,
+            "figure": "Figure 2-1"
+          },
+          "uncertainty": "High: patella top is not directly detected."
+        },
+        {
+          "criterionId": "torso_angle",
+          "criterion": "Torso angle",
+          "status": "cannot_assess",
+          "timestampSeconds": 19.7,
+          "observed": {
+            "side": "right",
+            "torsoAngleFromVerticalDegrees": 19.44,
+            "shoulder": {
+              "x": 564.72,
+              "y": 1037.81,
+              "confidence": 0.702
+            },
+            "hip": {
+              "x": 495.62,
+              "y": 1233.64,
+              "confidence": 0.545
+            }
+          },
+          "explanation": "The estimated torso angle relative to vertical is 19.44 degrees. This is a two-dimensional image measurement, not a complete assessment of spinal position or squat technique. The reference does not establish a universal acceptable angle threshold.",
+          "feedback": "Review the torso position alongside the bar position and balance. This measurement alone does not establish whether the technique meets the reference standard.",
+          "source": {
+            "document": "AI_Engineer_Hiring_Assignment.pdf",
+            "section": "Squat mechanics and balance",
+            "page": 14
+          },
+          "uncertainty": "Moderate to high: the angle depends on camera alignment and estimated shoulder and hip landmarks."
+        },
+        {
+          "criterionId": "bar_path",
+          "criterion": "Bar path",
+          "status": "cannot_assess",
+          "timestampSeconds": 19.7,
+          "observed": {
+            "barbellPosition": {
+              "x": 100,
+              "y": 928
+            }
+          },
+          "explanation": "The barbell position was tracked, but reliable foot landmarks were unavailable. Bar alignment with the middle of the foot cannot be assessed.",
+          "feedback": "Record a clear side-view video with the feet and barbell fully visible so their alignment can be evaluated.",
+          "source": {
+            "document": "AI_Engineer_Hiring_Assignment.pdf",
+            "section": "Squat mechanics and balance",
+            "page": 14
+          },
+          "uncertainty": "Heel and foot-index landmarks were unavailable. Ankle confidence was below the configured confidence threshold. Bar-to-midfoot alignment cannot be established reliably."
+        }
+      ],
+      "trackingWarnings": [
+        {
+          "timestampSeconds": 18.4,
+          "frameIndex": 184,
+          "movementPixels": 66.27,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 18.5,
+          "frameIndex": 185,
+          "movementPixels": 75.06,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 18.6,
+          "frameIndex": 186,
+          "movementPixels": 78.23,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 18.7,
+          "frameIndex": 187,
+          "movementPixels": 75.95,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 18.8,
+          "frameIndex": 188,
+          "movementPixels": 93.05,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 18.9,
+          "frameIndex": 189,
+          "movementPixels": 64.13,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 19.1,
+          "frameIndex": 191,
+          "movementPixels": 61.85,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 19.4,
+          "frameIndex": 194,
+          "movementPixels": 84.05,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 19.5,
+          "frameIndex": 195,
+          "movementPixels": 92.42,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 19.6,
+          "frameIndex": 196,
+          "movementPixels": 72.5,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 20.1,
+          "frameIndex": 201,
+          "movementPixels": 63.64,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 20.3,
+          "frameIndex": 203,
+          "movementPixels": 90,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 20.9,
+          "frameIndex": 209,
+          "movementPixels": 87.82,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 21,
+          "frameIndex": 210,
+          "movementPixels": 111.04,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 21.1,
+          "frameIndex": 211,
+          "movementPixels": 104.01,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        }
+      ]
+    },
+    {
+      "repetition": 5,
+      "timing": {
+        "startSeconds": 25.3,
+        "bottomSeconds": 26.5,
+        "endSeconds": 27.9
+      },
+      "findings": [
+        {
+          "criterionId": "squat_depth",
+          "criterion": "Squat depth",
+          "status": "cannot_assess",
+          "timestampSeconds": 26.5,
+          "explanation": "Hip and knee landmarks were not both reliable on the same side."
+        },
+        {
+          "criterionId": "torso_angle",
+          "criterion": "Torso angle",
+          "status": "cannot_assess",
+          "timestampSeconds": 26.5,
+          "observed": {
+            "side": "right",
+            "torsoAngleFromVerticalDegrees": 3.38,
+            "shoulder": {
+              "x": 567.15,
+              "y": 1051.18,
+              "confidence": 0.787
+            },
+            "hip": {
+              "x": 555.11,
+              "y": 1255.28,
+              "confidence": 0.594
+            }
+          },
+          "explanation": "The estimated torso angle relative to vertical is 3.38 degrees. This is a two-dimensional image measurement, not a complete assessment of spinal position or squat technique. The reference does not establish a universal acceptable angle threshold.",
+          "feedback": "Review the torso position alongside the bar position and balance. This measurement alone does not establish whether the technique meets the reference standard.",
+          "source": {
+            "document": "AI_Engineer_Hiring_Assignment.pdf",
+            "section": "Squat mechanics and balance",
+            "page": 14
+          },
+          "uncertainty": "Moderate to high: the angle depends on camera alignment and estimated shoulder and hip landmarks."
+        },
+        {
+          "criterionId": "bar_path",
+          "criterion": "Bar path",
+          "status": "cannot_assess",
+          "timestampSeconds": 26.5,
+          "observed": {
+            "barbellPosition": {
+              "x": 121,
+              "y": 991
+            }
+          },
+          "explanation": "The barbell position was tracked, but reliable foot landmarks were unavailable. Bar alignment with the middle of the foot cannot be assessed.",
+          "feedback": "Record a clear side-view video with the feet and barbell fully visible so their alignment can be evaluated.",
+          "source": {
+            "document": "AI_Engineer_Hiring_Assignment.pdf",
+            "section": "Squat mechanics and balance",
+            "page": 14
+          },
+          "uncertainty": "Heel and foot-index landmarks were unavailable. Ankle confidence was below the configured confidence threshold. Bar-to-midfoot alignment cannot be established reliably."
+        }
+      ],
+      "trackingWarnings": [
+        {
+          "timestampSeconds": 25.6,
+          "frameIndex": 256,
+          "movementPixels": 78.23,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 25.7,
+          "frameIndex": 257,
+          "movementPixels": 66.07,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 25.8,
+          "frameIndex": 258,
+          "movementPixels": 80.05,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 25.9,
+          "frameIndex": 259,
+          "movementPixels": 54.74,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 26,
+          "frameIndex": 260,
+          "movementPixels": 51.79,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 26.3,
+          "frameIndex": 263,
+          "movementPixels": 75,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 26.9,
+          "frameIndex": 269,
+          "movementPixels": 76.9,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 27,
+          "frameIndex": 270,
+          "movementPixels": 87.62,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 27.2,
+          "frameIndex": 272,
+          "movementPixels": 97.95,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 27.3,
+          "frameIndex": 273,
+          "movementPixels": 64.76,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 27.4,
+          "frameIndex": 274,
+          "movementPixels": 111.61,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        }
+      ]
+    },
+    {
+      "repetition": 6,
+      "timing": {
+        "startSeconds": 33.1,
+        "bottomSeconds": 34.5,
+        "endSeconds": 36.4
+      },
+      "findings": [
+        {
+          "criterionId": "squat_depth",
+          "criterion": "Squat depth",
+          "status": "cannot_assess",
+          "timestampSeconds": 34.5,
+          "observed": {
+            "side": "left",
+            "estimatedHipJoint": {
+              "x": 657.96,
+              "y": 1224.31,
+              "confidence": 0.592
+            },
+            "estimatedKneeJoint": {
+              "x": 771.59,
+              "y": 1260.1,
+              "confidence": 0.582
+            },
+            "hipToKneeJointVerticalDifferencePixels": -35.79
+          },
+          "explanation": "The reference compares the hip with the top of the patella. The available pose model provides an estimated knee-joint center, not the top of the patella. Therefore the required anatomical comparison cannot be established from these landmarks alone.",
+          "feedback": "Record a clear side-view video with the hip and kneecap visible. No depth pass or fail conclusion is made for this repetition.",
+          "source": {
+            "document": "AI_Engineer_Hiring_Assignment.pdf",
+            "section": "Squat Depth - Safety and Importance",
+            "page": 18,
+            "figure": "Figure 2-1"
+          },
+          "uncertainty": "High: patella top is not directly detected."
+        },
+        {
+          "criterionId": "torso_angle",
+          "criterion": "Torso angle",
+          "status": "cannot_assess",
+          "timestampSeconds": 34.5,
+          "observed": {
+            "side": "right",
+            "torsoAngleFromVerticalDegrees": 6.14,
+            "shoulder": {
+              "x": 608.05,
+              "y": 1046.74,
+              "confidence": 0.765
+            },
+            "hip": {
+              "x": 588.08,
+              "y": 1232.23,
+              "confidence": 0.6
+            }
+          },
+          "explanation": "The estimated torso angle relative to vertical is 6.14 degrees. This is a two-dimensional image measurement, not a complete assessment of spinal position or squat technique. The reference does not establish a universal acceptable angle threshold.",
+          "feedback": "Review the torso position alongside the bar position and balance. This measurement alone does not establish whether the technique meets the reference standard.",
+          "source": {
+            "document": "AI_Engineer_Hiring_Assignment.pdf",
+            "section": "Squat mechanics and balance",
+            "page": 14
+          },
+          "uncertainty": "Moderate to high: the angle depends on camera alignment and estimated shoulder and hip landmarks."
+        },
+        {
+          "criterionId": "bar_path",
+          "criterion": "Bar path",
+          "status": "cannot_assess",
+          "timestampSeconds": 34.5,
+          "observed": {
+            "barbellPosition": {
+              "x": 154,
+              "y": 1006
+            }
+          },
+          "explanation": "The barbell position was tracked, but reliable foot landmarks were unavailable. Bar alignment with the middle of the foot cannot be assessed.",
+          "feedback": "Record a clear side-view video with the feet and barbell fully visible so their alignment can be evaluated.",
+          "source": {
+            "document": "AI_Engineer_Hiring_Assignment.pdf",
+            "section": "Squat mechanics and balance",
+            "page": 14
+          },
+          "uncertainty": "Heel and foot-index landmarks were unavailable. Ankle confidence was below the configured confidence threshold. Bar-to-midfoot alignment cannot be established reliably."
+        }
+      ],
+      "trackingWarnings": [
+        {
+          "timestampSeconds": 34,
+          "frameIndex": 340,
+          "movementPixels": 89.5,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 34.3,
+          "frameIndex": 343,
+          "movementPixels": 85.8,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 34.6,
+          "frameIndex": 346,
+          "movementPixels": 61.19,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 35.2,
+          "frameIndex": 352,
+          "movementPixels": 89.5,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 35.3,
+          "frameIndex": 353,
+          "movementPixels": 112.93,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        },
+        {
+          "timestampSeconds": 35.4,
+          "frameIndex": 354,
+          "movementPixels": 66,
+          "message": "Unusually large barbell tracking movement detected. Review this section of the annotated video."
+        }
+      ]
+    }
+  ]
+}

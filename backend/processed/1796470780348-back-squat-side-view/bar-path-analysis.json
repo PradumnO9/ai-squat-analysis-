@@ -1,0 +1,62 @@
+{
+  "criterion": "bar_path",
+  "totalRepetitions": 2,
+  "results": [
+    {
+      "repetition": 1,
+      "timestampSeconds": 2.1,
+      "criterion": "bar_path",
+      "status": "cannot_assess",
+      "measurementStatus": "tracked",
+      "measurementLabel": "Barbell position tracked",
+      "barbellObservation": {
+        "x": 480,
+        "y": 1118
+      },
+      "observed": {
+        "barbellPosition": {
+          "x": 480,
+          "y": 1118
+        }
+      },
+      "explanation": "The barbell position was successfully tracked at the bottom position. However, reliable midfoot landmarks are unavailable, so bar-over-midfoot alignment cannot be assessed.",
+      "source": {
+        "section": "Squat mechanics and balance",
+        "page": 14
+      },
+      "uncertainty": "Barbell position is tracked, but its alignment with the midfoot cannot be established reliably.",
+      "limitations": [
+        "Heel and foot-index landmarks are not reliably available.",
+        "Bar-over-midfoot alignment cannot be established."
+      ]
+    },
+    {
+      "repetition": 2,
+      "timestampSeconds": 6.2,
+      "criterion": "bar_path",
+      "status": "cannot_assess",
+      "measurementStatus": "tracked",
+      "measurementLabel": "Barbell position tracked",
+      "barbellObservation": {
+        "x": 486,
+        "y": 1124
+      },
+      "observed": {
+        "barbellPosition": {
+          "x": 486,
+          "y": 1124
+        }
+      },
+      "explanation": "The barbell position was successfully tracked at the bottom position. However, reliable midfoot landmarks are unavailable, so bar-over-midfoot alignment cannot be assessed.",
+      "source": {
+        "section": "Squat mechanics and balance",
+        "page": 14
+      },
+      "uncertainty": "Barbell position is tracked, but its alignment with the midfoot cannot be established reliably.",
+      "limitations": [
+        "Heel and foot-index landmarks are not reliably available.",
+        "Bar-over-midfoot alignment cannot be established."
+      ]
+    }
+  ]
+}
