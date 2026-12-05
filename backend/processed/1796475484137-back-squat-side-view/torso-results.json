@@ -1,0 +1,67 @@
+{
+  "criterionId": "torso_angle",
+  "criterion": "Torso angle",
+  "totalRepetitions": 2,
+  "assessments": [
+    {
+      "repetition": 1,
+      "criterion": "Torso angle",
+      "status": "cannot_assess",
+      "measurementStatus": "measured",
+      "measurementLabel": "Torso angle measured",
+      "timestampSeconds": 2.1,
+      "observed": {
+        "side": "right",
+        "torsoAngleFromVerticalDegrees": 26.19,
+        "shoulder": {
+          "x": 579.72,
+          "y": 1133.08,
+          "confidence": 0.59
+        },
+        "hip": {
+          "x": 685.34,
+          "y": 1347.82,
+          "confidence": 0.707
+        }
+      },
+      "explanation": "The estimated torso angle relative to vertical is 26.19 degrees. This measurement is available, but it does not independently establish correct or incorrect squat technique. The reference does not specify a universal acceptable torso-angle threshold.",
+      "feedback": "Review the torso position alongside the bar position and balance. This measurement alone does not establish whether the technique meets the reference standard.",
+      "uncertainty": "Moderate to high: the angle depends on camera alignment and estimated shoulder and hip landmarks.",
+      "source": {
+        "document": "AI_Engineer_Hiring_Assignment.pdf",
+        "section": "Squat mechanics and balance",
+        "page": 14
+      }
+    },
+    {
+      "repetition": 2,
+      "criterion": "Torso angle",
+      "status": "cannot_assess",
+      "measurementStatus": "measured",
+      "measurementLabel": "Torso angle measured",
+      "timestampSeconds": 6.2,
+      "observed": {
+        "side": "left",
+        "torsoAngleFromVerticalDegrees": 33.94,
+        "shoulder": {
+          "x": 552.89,
+          "y": 1139.63,
+          "confidence": 0.63
+        },
+        "hip": {
+          "x": 709.1,
+          "y": 1371.77,
+          "confidence": 0.744
+        }
+      },
+      "explanation": "The estimated torso angle relative to vertical is 33.94 degrees. This measurement is available, but it does not independently establish correct or incorrect squat technique. The reference does not specify a universal acceptable torso-angle threshold.",
+      "feedback": "Review the torso position alongside the bar position and balance. This measurement alone does not establish whether the technique meets the reference standard.",
+      "uncertainty": "Moderate to high: the angle depends on camera alignment and estimated shoulder and hip landmarks.",
+      "source": {
+        "document": "AI_Engineer_Hiring_Assignment.pdf",
+        "section": "Squat mechanics and balance",
+        "page": 14
+      }
+    }
+  ]
+}
